@@ -1,9 +1,9 @@
 {
-  "name": "static-site-starter",
+  "name": "alraya-law-static-site",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Bilingual static multi-page starter with Vite, Tailwind CSS and a small in-house template pipeline.",
+  "description": "Bilingual static website for Al-Raya Law Firm & Legal Consultancy, built with Vite, Tailwind CSS and original vanilla JavaScript.",
   "scripts": {
     "dev": "node scripts/build-pages.mjs && vite",
     "build": "node scripts/build-pages.mjs && vite build",

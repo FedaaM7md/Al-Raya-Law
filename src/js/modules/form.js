@@ -103,8 +103,11 @@ export function initForms() {
       const lines = [];
 
       for (const field of form.querySelectorAll('[data-wa-label]')) {
-        const value = field.value.trim();
-        if (value !== '') lines.push(`${field.getAttribute('data-wa-label')}: ${value}`);
+        const raw = field.value.trim();
+        if (raw === '') continue;
+        const selected = field instanceof HTMLSelectElement ? field.selectedOptions[0] : null;
+        const value = selected && selected.value === raw ? selected.textContent.trim() : raw;
+        lines.push(`${field.getAttribute('data-wa-label')}: ${value}`);
       }
 
       const parts = [];

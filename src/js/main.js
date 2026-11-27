@@ -1,25 +1,21 @@
 import { initDrawer } from './modules/drawer.js';
-import { initDialogs } from './modules/dialog.js';
-import { initTabs } from './modules/tabs.js';
-import { initFilters } from './modules/filters.js';
-import { initSliders } from './modules/slider.js';
-import { initLightbox } from './modules/lightbox.js';
 import { initForms } from './modules/form.js';
-import { initCart } from './modules/cart.js';
 import { initReveal } from './modules/reveal.js';
 import { initHeader } from './modules/header.js';
+import { initEmblem } from './modules/emblem.js';
+import { initPracticeNav } from './modules/practice.js';
+import { initPrint } from './modules/print.js';
+import { initContactArea } from './modules/contact.js';
 
 function boot() {
   initHeader();
   initDrawer();
-  initDialogs();
-  initTabs();
-  initFilters();
-  initSliders();
-  initLightbox();
   initForms();
-  initCart();
   initReveal();
+  initEmblem();
+  initPracticeNav();
+  initPrint();
+  initContactArea();
 }
 
 if (document.readyState === 'loading') {
