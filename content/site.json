@@ -1,17 +1,21 @@
 {
   "brand": {
     "name": {
-      "ar": "نواة",
-      "en": "Nawa"
+      "ar": "مكتب الراية",
+      "en": "Al-Raya"
+    },
+    "legalName": {
+      "ar": "مكتب الراية للمحاماة والاستشارات القانونية",
+      "en": "Al-Raya Law Firm & Legal Consultancy"
     },
     "tagline": {
-      "ar": "استوديو تصميم وتطوير",
-      "en": "Design & build studio"
+      "ar": "للمحاماة والاستشارات القانونية",
+      "en": "Law Firm & Legal Consultancy"
     },
-    "logoMark": "<svg viewBox=\"0 0 40 40\" aria-hidden=\"true\" focusable=\"false\"><path fill-rule=\"evenodd\" fill=\"currentColor\" d=\"M20 3.5c6.4 5.2 10.5 10.4 10.5 16.6a10.5 10.5 0 1 1-21 0C9.5 13.9 13.6 8.7 20 3.5Zm0 9.2c-3.1 3.1-4.4 5.5-4.4 8.1a4.4 4.4 0 1 0 8.8 0c0-2.6-1.3-5-4.4-8.1Z\"/></svg>",
-    "faviconGlyph": "M20 3.5c6.4 5.2 10.5 10.4 10.5 16.6a10.5 10.5 0 1 1-21 0C9.5 13.9 13.6 8.7 20 3.5Zm0 9.2c-3.1 3.1-4.4 5.5-4.4 8.1a4.4 4.4 0 1 0 8.8 0c0-2.6-1.3-5-4.4-8.1Z"
+    "logoMark": "<svg viewBox=\"0 0 44 48\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 43V20C5 9.5 13 4.4 22 2.5 31 4.4 39 9.5 39 20v23\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M22 9v27\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M22 12.5c5.4-2.1 10-.9 14 .8-.9 3.5-.9 7 0 10.5-4-1.7-8.6-2.7-14-.6Z\" fill=\"currentColor\"/><path d=\"M12 36h20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"22\" cy=\"6.5\" r=\"1.4\" fill=\"currentColor\"/></svg>",
+    "faviconGlyph": "M5 43V20C5 9.5 13 4.4 22 2.5 31 4.4 39 9.5 39 20v23M22 9v27M22 12.5c5.4-2.1 10-.9 14 .8-.9 3.5-.9 7 0 10.5-4-1.7-8.6-2.7-14-.6ZM12 36h20"
   },
-  "baseUrl": "https://example.com",
+  "baseUrl": "https://alraya-law.example.com",
   "defaultLocale": "ar",
   "locales": [
     {
@@ -26,26 +30,40 @@
     }
   ],
   "theme": {
-    "ink": "#122028",
-    "brand": "#1e6b5a",
-    "brandSoft": "#dfece7",
-    "accent": "#d3714c",
-    "paper": "#f6f3ec",
-    "surface": "#fffdf8",
-    "muted": "#5f6d68",
-    "line": "#ded9cd"
+    "ink": "#10231C",
+    "brand": "#10231C",
+    "brandSoft": "#E7E1D3",
+    "accent": "#9C7C45",
+    "paper": "#F4F0E6",
+    "surface": "#FBF8F1",
+    "muted": "#5F665F",
+    "line": "#D8CFBC"
   },
   "assets": {
-    "favicon": "auto",
+    "favicon": "/favicon.svg",
     "ogImage": "auto"
   },
   "header": {
+    "topbar": {
+      "location": {
+        "ar": "الرياض · المملكة العربية السعودية",
+        "en": "Riyadh · Kingdom of Saudi Arabia"
+      },
+      "founded": {
+        "ar": "تأسس عام 1998",
+        "en": "Established 1998"
+      },
+      "note": {
+        "ar": "استشارات قانونية · تمثيل قضائي · تحكيم",
+        "en": "Legal counsel · Litigation · Arbitration"
+      }
+    },
     "cta": {
       "label": {
-        "ar": "ابدأ مشروعك",
-        "en": "Start a project"
+        "ar": "اطلب استشارة",
+        "en": "Request a consultation"
       },
-      "path": "/#contact"
+      "path": "/contact/"
     }
   },
   "nav": [
@@ -58,26 +76,26 @@
       }
     },
     {
-      "key": "services",
-      "path": "/#services",
+      "key": "practice",
+      "path": "/practice-areas/",
       "label": {
-        "ar": "الخدمات",
-        "en": "Services"
+        "ar": "مجالات الممارسة",
+        "en": "Practice areas"
       }
     },
     {
-      "key": "work",
-      "path": "/#work",
+      "key": "profile",
+      "path": "/profile/",
       "label": {
-        "ar": "الأعمال",
-        "en": "Work"
+        "ar": "الملف التعريفي",
+        "en": "Firm profile"
       }
     },
     {
       "key": "contact",
-      "path": "/#contact",
+      "path": "/contact/",
       "label": {
-        "ar": "تواصل",
+        "ar": "اتصل بنا",
         "en": "Contact"
       }
     }
@@ -88,28 +106,28 @@
     "whatsapp": "966500000000",
     "email": "info@example.com",
     "address": {
-      "ar": "حي النرجس، الرياض",
-      "en": "Al Narjis District, Riyadh"
+      "ar": "حي العليا، الرياض",
+      "en": "Al Olaya District, Riyadh"
     },
     "hours": {
-      "ar": "الأحد – الخميس، ٩ صباحًا – ٦ مساءً",
+      "ar": "الأحد – الخميس، 9:00 صباحًا – 6:00 مساءً",
       "en": "Sunday – Thursday, 9 am – 6 pm"
     },
-    "mapsUrl": "https://maps.google.com/?q=24.7743,46.7386",
+    "mapsUrl": "https://maps.google.com/?q=24.6877,46.6858",
     "whatsappIntro": {
-      "ar": "مرحبًا نواة، أرغب في مناقشة مشروع جديد.",
-      "en": "Hello Nawa, I would like to discuss a new project."
+      "ar": "مرحبًا مكتب الراية، أرغب في الاستفسار عن استشارة قانونية.",
+      "en": "Hello Al-Raya, I would like to ask about a legal consultation."
     },
     "whatsappLabel": {
-      "ar": "تواصل عبر واتساب",
-      "en": "Chat on WhatsApp"
+      "ar": "استشارة عبر واتساب",
+      "en": "Consult on WhatsApp"
     },
     "phoneLabel": {
-      "ar": "هاتف",
-      "en": "Phone"
+      "ar": "هاتف المكتب",
+      "en": "Office telephone"
     },
     "emailLabel": {
-      "ar": "بريد إلكتروني",
+      "ar": "البريد الإلكتروني",
       "en": "Email"
     },
     "addressLabel": {
@@ -117,27 +135,11 @@
       "en": "Address"
     },
     "hoursLabel": {
-      "ar": "ساعات العمل",
-      "en": "Opening hours"
+      "ar": "ساعات الاستقبال",
+      "en": "Office hours"
     }
   },
   "social": [
-    {
-      "label": {
-        "ar": "إنستغرام",
-        "en": "Instagram"
-      },
-      "url": "https://www.instagram.com/",
-      "icon": "instagram"
-    },
-    {
-      "label": {
-        "ar": "دريبل",
-        "en": "Dribbble"
-      },
-      "url": "https://dribbble.com/",
-      "icon": "dribbble"
-    },
     {
       "label": {
         "ar": "لينكدإن",
@@ -145,27 +147,24 @@
       },
       "url": "https://www.linkedin.com/",
       "icon": "linkedin"
+    },
+    {
+      "label": {
+        "ar": "منصة إكس",
+        "en": "X"
+      },
+      "url": "https://x.com/",
+      "icon": "x"
     }
   ],
   "form": {
     "endpoint": "",
     "minSeconds": 3
   },
-  "cartKey": "nawa-demo-cart",
-  "cart": {
-    "added": {
-      "ar": "أُضيف إلى السلة",
-      "en": "Added to the cart"
-    },
-    "removed": {
-      "ar": "أُزيل من السلة",
-      "en": "Removed from the cart"
-    }
-  },
   "seo": {
     "ogImageAlt": {
-      "ar": "تكوين تجريدي بألوان هوية نواة",
-      "en": "An abstract composition in the Nawa brand palette"
+      "ar": "شعار مكتب الراية على خلفية خضراء داكنة بخطوط ذهبية",
+      "en": "The Al-Raya emblem on a deep green ground with fine gold lines"
     }
   },
   "a11y": {
@@ -198,34 +197,12 @@
       "en": "Footer links"
     },
     "footerExplore": {
-      "ar": "استكشف",
-      "en": "Explore"
+      "ar": "صفحات المكتب",
+      "en": "Firm pages"
     },
     "footerContact": {
-      "ar": "تواصل",
+      "ar": "للتواصل",
       "en": "Contact"
-    },
-    "lightbox": {
-      "label": {
-        "ar": "عارض الصور",
-        "en": "Image viewer"
-      },
-      "close": {
-        "ar": "أغلق العارض",
-        "en": "Close viewer"
-      },
-      "prev": {
-        "ar": "الصورة السابقة",
-        "en": "Previous image"
-      },
-      "next": {
-        "ar": "الصورة التالية",
-        "en": "Next image"
-      },
-      "counter": {
-        "ar": "{current} من {total}",
-        "en": "{current} of {total}"
-      }
     },
     "dialogClose": {
       "ar": "أغلق النافذة",
@@ -238,12 +215,24 @@
   },
   "footer": {
     "blurb": {
-      "ar": "استوديو مستقل للتصميم والتطوير. نعمل مع العلامات الطموحة على بناء حضور رقمي هادئ وواضح.",
-      "en": "An independent design and build studio. We help ambitious brands create a calm, clear digital presence."
+      "ar": "مكتب محاماة واستشارات قانونية في الرياض، يجمع بين دراسة القانون ووضوح الرأي والالتزام بسرية موكليه. نعمل مع الأفراد والشركات في المملكة العربية السعودية.",
+      "en": "A law firm and legal consultancy in Riyadh, combining careful legal study, clear advice and client confidentiality. We act for individuals and companies across Saudi Arabia."
+    },
+    "note": {
+      "ar": "المواد المنشورة على هذا الموقع للتوعية العامة، ولا تُعد استشارة قانونية. تُحدد الاستشارة بعد مراجعة الوقائع والمستندات.",
+      "en": "Material on this site is general legal information, not legal advice. Advice is given only after reviewing the facts and documents."
+    },
+    "mapLabel": {
+      "ar": "الموقع على الخريطة",
+      "en": "Find the office"
+    },
+    "aboutTitle": {
+      "ar": "عن المكتب",
+      "en": "About the firm"
     },
     "copyright": {
-      "ar": "© 2026 نواة. جميع الحقوق محفوظة.",
-      "en": "© 2026 Nawa. All rights reserved."
+      "ar": "© 2026 مكتب الراية. جميع الحقوق محفوظة.",
+      "en": "© 2026 Al-Raya. All rights reserved."
     },
     "creditLabel": {
       "ar": "تصميم وتطوير: فداء محمد",

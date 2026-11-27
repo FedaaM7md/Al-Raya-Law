@@ -1,6 +1,17 @@
 <header class="site-header" data-site-header>
+  <div class="header-top">
+    <div class="container header-top-inner">
+      <p class="header-top-place">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s6.5-5.2 6.5-10.4a6.5 6.5 0 1 0-13 0C5.5 15.8 12 21 12 21Z"/><circle cx="12" cy="10.4" r="2.2"/></svg>
+        <span>{{site.header.topbar.location}}</span>
+      </p>
+      <p class="header-top-note">{{site.header.topbar.note}}</p>
+      <p class="header-top-founded">{{site.header.topbar.founded}}</p>
+    </div>
+  </div>
+
   <div class="container header-inner">
-    <a class="brand" href="{{site.header.homeHref}}" aria-label="{{site.brand.name}} — {{site.brand.tagline}}">
+    <a class="brand" href="{{site.header.homeHref}}" aria-label="{{site.brand.legalName}}">
       <span class="brand-mark">{{{site.brand.logoMark}}}</span>
       <span class="brand-copy">
         <span class="brand-name">{{site.brand.name}}</span>
@@ -16,15 +27,16 @@
 
     <div class="header-actions">
       <a class="lang-link" href="{{language.url}}" hreflang="{{language.other}}" lang="{{language.other}}" aria-label="{{site.a11y.languageSwitch}}">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17M12 3c2.4 2.5 3.7 5.6 3.7 9S14.4 18.5 12 21c-2.4-2.5-3.7-5.6-3.7-9S9.6 5.5 12 3Z"/></svg>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.2 2.4 3.4 5.3 3.4 8.5s-1.2 6.1-3.4 8.5c-2.2-2.4-3.4-5.3-3.4-8.5s1.2-6.1 3.4-8.5Z"/></svg>
         <span class="lang-long">{{language.otherName}}</span>
-        <span class="lang-short">{{language.other}}</span>
+        <span class="lang-short">{{#if isRtl}}EN{{else}}ع{{/if}}</span>
       </a>
-      <a class="btn btn-primary btn-sm header-cta" href="{{site.header.ctaHref}}">{{site.header.cta.label}}</a>
+      <a class="btn btn-outline btn-sm header-cta" href="{{site.header.ctaHref}}">{{site.header.cta.label}}</a>
       <button class="icon-button menu-button" type="button" data-drawer-open="site-drawer" aria-controls="site-drawer" aria-expanded="false" aria-label="{{site.a11y.openMenu}}">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h11"/></svg>
       </button>
     </div>
   </div>
+  <div class="header-gold-rule" aria-hidden="true"></div>
 </header>
 {{> drawer}}

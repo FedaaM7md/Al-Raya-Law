@@ -1,0 +1,226 @@
+{
+  "key": "contact",
+  "path": "/contact/",
+  "template": "contact",
+  "order": 4,
+  "ar": {
+    "title": "طلب استشارة قانونية | مكتب الراية",
+    "description": "اطلب استشارة قانونية من مكتب الراية في الرياض: حدد مجال القانون ووقت التواصل المفضل، وسنرد خلال يوم عمل واحد.",
+    "ogType": "website",
+    "bodyClass": "page-contact",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "name": "طلب استشارة — مكتب الراية",
+      "description": "نموذج طلب استشارة قانونية وبيانات التواصل مع مكتب الراية في الرياض.",
+      "mainEntity": {
+        "@type": "LegalService",
+        "name": "مكتب الراية للمحاماة والاستشارات القانونية",
+        "telephone": "+966500000000",
+        "email": "info@example.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "الرياض",
+          "addressCountry": "SA"
+        }
+      }
+    },
+    "hero": {
+      "eyebrow": "طلب استشارة",
+      "title": "استشارة تبدأ بوصف واضح.",
+      "lead": "أخبرنا بالحد الأدنى عن المسألة: من أنت، وما الموضوع، وما القرار الذي تحتاجه. لا نطلب مستندات في هذه المرحلة، لكن الوصف المحدد يختصر الطريق.",
+      "asideLabel": "قبل أن ترسل",
+      "asideText": "نستقبل طلبات الاستشارة من الأحد إلى الخميس. الرد الأولي خلال يوم عمل واحد، والموعد يُحدد بعد مراجعة الطلب.",
+      "asideItems": [
+        "وصف مختصر للوقائع",
+        "مجال القانون الأقرب",
+        "وقت التواصل المفضل"
+      ]
+    },
+    "form": {
+      "title": "نموذج الاستشارة",
+      "lead": "الحقول المعلّمة بـ * مطلوبة. سيُفتح واتساب برسالة جاهزة بعد التحقق من البيانات.",
+      "waIntro": "طلب استشارة جديد من موقع مكتب الراية",
+      "labels": {
+        "name": "الاسم الكامل",
+        "entity": "الجهة أو الشركة (اختياري)",
+        "email": "البريد الإلكتروني",
+        "phone": "رقم الجوال",
+        "area": "مجال القانون",
+        "time": "وقت التواصل المفضل",
+        "message": "وصف المسألة",
+        "consent": "أوافق على استخدام بياناتي للتواصل بشأن هذا الطلب فقط."
+      },
+      "placeholders": {
+        "name": "اسمك الكريم",
+        "entity": "اسم المنشأة إن وجد",
+        "email": "name@example.com",
+        "phone": "+966 50 000 0000",
+        "message": "ما الذي حدث؟ وما القرار أو الإجراء الذي تحتاجه الآن؟ اذكر التواريخ والأطراف إن أمكن."
+      },
+      "areaPlaceholder": "اختر المجال الأقرب",
+      "timePlaceholder": "اختر وقتًا",
+      "timeOptions": [
+        "صباحًا · 9:00 – 12:00",
+        "بعد الظهر · 12:00 – 3:00",
+        "مساءً · 3:00 – 6:00",
+        "أي وقت خلال ساعات العمل"
+      ],
+      "submit": "أرسل الطلب عبر واتساب",
+      "note": "لا يُرسل بريد إلكتروني من هذا الموقع. تُستخدم البيانات لترتيب الاستشارة فقط.",
+      "requiredNote": "الحقول المعلّمة بـ * مطلوبة.",
+      "errors": {
+        "required": "هذا الحقل مطلوب.",
+        "email": "تحقق من صيغة البريد الإلكتروني.",
+        "minlength": "أضف تفاصيل أكثر قليلًا عن المسألة.",
+        "consent": "يلزم تأكيد الموافقة للمتابعة.",
+        "send": "تعذر إرسال الطلب الآن. حاول مرة أخرى.",
+        "summary": "يرجى تصحيح الحقول المعلّمة."
+      },
+      "successTitle": "وصلنا طلبك.",
+      "successBody": "شكرًا لك. إن لم تُفتح نافذة واتساب، استخدم الرابط أدناه لإكمال المحادثة. سنرد خلال يوم عمل واحد.",
+      "whatsappFallback": "فتح واتساب"
+    },
+    "direct": {
+      "title": "قنوات مباشرة",
+      "note": "للطلبات العاجلة، اتصل بالمكتب أو راسلنا على واتساب. لا نقدم استشارة قانونية عبر الرسائل النصية القصيرة.",
+      "mapLabel": "افتح الموقع في خرائط جوجل"
+    },
+    "map": {
+      "title": "موقع المكتب",
+      "alt": "خريطة توضيحية لحي العليا في الرياض بخطوط ذهبية تشير إلى موقع المكتب",
+      "caption": "حي العليا، الرياض. الموقع تقريبي لأغراض العرض، والوصول بموعد مسبق.",
+      "linkLabel": "الاتجاهات على خرائط جوجل",
+      "width": 900,
+      "height": 700
+    },
+    "next": {
+      "title": "ما يحدث بعد ذلك",
+      "steps": [
+        {
+          "title": "مراجعة أولية",
+          "body": "نقرأ الطلب ونحدد إن كانت المسألة تدخل في نطاق عملنا."
+        },
+        {
+          "title": "مكالمة قصيرة",
+          "body": "نتصل في الوقت المفضل للتحقق من الوقائع والمستندات المطلوبة."
+        },
+        {
+          "title": "موعد ومستندات",
+          "body": "نحدد موعد الاستشارة ونرسل قائمة مختصرة بما يلزم إحضاره."
+        }
+      ]
+    },
+    "disclaimer": "إرسال النموذج لا ينشئ علاقة محامٍ بموكل، ولا يوقف أي مدة نظامية. لا تشارك معلومات سرية قبل تأكيد الموعد."
+  },
+  "en": {
+    "title": "Request a legal consultation | Al-Raya",
+    "description": "Request a legal consultation from Al-Raya in Riyadh: choose the area of law and preferred contact time. We reply within one working day.",
+    "ogType": "website",
+    "bodyClass": "page-contact",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "name": "Request a consultation — Al-Raya",
+      "description": "A legal consultation request form and contact details for Al-Raya in Riyadh.",
+      "mainEntity": {
+        "@type": "LegalService",
+        "name": "Al-Raya Law Firm & Legal Consultancy",
+        "telephone": "+966500000000",
+        "email": "info@example.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Riyadh",
+          "addressCountry": "SA"
+        }
+      }
+    },
+    "hero": {
+      "eyebrow": "Request a consultation",
+      "title": "Advice begins with a clear account.",
+      "lead": "Tell us the minimum: who you are, what the matter is, and what decision you need to make. We do not ask for documents at this stage, but a specific account shortens the path.",
+      "asideLabel": "Before you send",
+      "asideText": "We receive consultation requests Sunday to Thursday. The first reply is within one working day, and a meeting is set after reviewing the request.",
+      "asideItems": [
+        "A short account of the facts",
+        "The closest area of law",
+        "Your preferred contact time"
+      ]
+    },
+    "form": {
+      "title": "Consultation request",
+      "lead": "Fields marked * are required. WhatsApp will open with a prepared message once the details are checked.",
+      "waIntro": "New consultation request from the Al-Raya website",
+      "labels": {
+        "name": "Full name",
+        "entity": "Organisation or company (optional)",
+        "email": "Email",
+        "phone": "Mobile number",
+        "area": "Area of law",
+        "time": "Preferred contact time",
+        "message": "The matter",
+        "consent": "I agree to my details being used to respond to this request only."
+      },
+      "placeholders": {
+        "name": "Your name",
+        "entity": "Company name, if any",
+        "email": "name@example.com",
+        "phone": "+966 50 000 0000",
+        "message": "What happened, and what decision or step do you need now? Include dates and parties where possible."
+      },
+      "areaPlaceholder": "Choose the closest area",
+      "timePlaceholder": "Choose a time",
+      "timeOptions": [
+        "Morning · 9:00 – 12:00",
+        "Afternoon · 12:00 – 3:00",
+        "Late afternoon · 3:00 – 6:00",
+        "Any time during office hours"
+      ],
+      "submit": "Send via WhatsApp",
+      "note": "This site does not send email. Your details are used only to arrange the consultation.",
+      "requiredNote": "Fields marked * are required.",
+      "errors": {
+        "required": "This field is required.",
+        "email": "Check the email address.",
+        "minlength": "Please add a little more detail about the matter.",
+        "consent": "Please confirm your consent to continue.",
+        "send": "The request could not be sent. Please try again.",
+        "summary": "Please correct the highlighted fields."
+      },
+      "successTitle": "Your request is with us.",
+      "successBody": "Thank you. If WhatsApp did not open, use the link below to finish the conversation. We reply within one working day.",
+      "whatsappFallback": "Open WhatsApp"
+    },
+    "direct": {
+      "title": "Direct channels",
+      "note": "For urgent matters, call the office or message us on WhatsApp. We do not give legal advice by text message.",
+      "mapLabel": "Open the location in Google Maps"
+    },
+    "map": {
+      "title": "Office location",
+      "alt": "An illustrative map of the Al Olaya district in Riyadh with gold lines marking the office location",
+      "caption": "Al Olaya, Riyadh. The location is indicative for presentation; visits are by appointment.",
+      "linkLabel": "Directions on Google Maps",
+      "width": 900,
+      "height": 700
+    },
+    "next": {
+      "title": "What happens next",
+      "steps": [
+        {
+          "title": "Initial review",
+          "body": "We read the request and decide whether the matter falls within our practice."
+        },
+        {
+          "title": "A short call",
+          "body": "We call at your preferred time to confirm the facts and the documents needed."
+        },
+        {
+          "title": "Meeting and documents",
+          "body": "We set the consultation and send a short list of what to bring."
+        }
+      ]
+    },
+    "disclaimer": "Sending this form does not create a lawyer–client relationship or suspend any statutory period. Do not share confidential information before a meeting is confirmed."
+  }
+}

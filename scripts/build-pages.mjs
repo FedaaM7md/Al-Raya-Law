@@ -12,7 +12,8 @@ import {
   localize,
   normalizeBaseUrl,
   normalizePagePath,
-  pageOutputFile
+  pageOutputFile,
+  readJson
 } from './lib/site.mjs';
 import { socialIcon } from './lib/icons.mjs';
 import { makeSocialCard } from './lib/png.mjs';
@@ -120,7 +121,7 @@ function sitemapXml(site, pages) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`;
 }
 
-function validate(site, pages) {
+function validate(site, pages, areas) {
   ensure(site.brand && site.brand.name, 'content/site.json must define brand.name');
   ensure(site.baseUrl, 'content/site.json must define baseUrl');
   ensureUrl(site.baseUrl, 'site.baseUrl');
@@ -131,6 +132,23 @@ function validate(site, pages) {
   ensure(Array.isArray(site.nav) && site.nav.length > 0, 'site.nav must list at least one navigation item');
   ensure(site.contacts && site.contacts.whatsapp, 'site.contacts.whatsapp is required');
   ensure(pages.length > 0, 'content/pages must contain at least one page');
+  ensure(
+    Array.isArray(areas) && areas.length === 8,
+    'content/practice-areas.json must contain the eight practice areas'
+  );
+  for (const area of areas) {
+    ensure(area.id && area.number, 'Every practice area needs an id and number');
+    for (const locale of site.locales) {
+      ensure(
+        area.title && area.title[locale.code],
+        `Practice area ${area.id} needs a ${locale.code} title`
+      );
+      ensure(
+        area.summary && area.summary[locale.code],
+        `Practice area ${area.id} needs a ${locale.code} summary`
+      );
+    }
+  }
 
   const keys = new Set();
   const paths = new Set();
@@ -173,7 +191,7 @@ function phoneLink(phone) {
   return `tel:${String(phone).replace(/[^\d+]/g, '')}`;
 }
 
-function buildContext({ site, page, locale, nav, languages }) {
+function buildContext({ site, page, locale, nav, languages, areas }) {
   const base = normalizeBaseUrl(site.baseUrl);
   const siteData = localize(site, locale);
   const pageData = localize(page[locale], locale);
@@ -207,6 +225,8 @@ function buildContext({ site, page, locale, nav, languages }) {
     siteData.header.ctaHref = localeUrl(locale, site.header.cta.path);
   }
   siteData.header.homeHref = localeUrl(locale, '/');
+  siteData.practiceAreas = localize(areas, locale);
+  siteData.areaCount = areas.length;
   siteData.social = (siteData.social || []).map((item) => ({
     ...item,
     iconSvg: socialIcon(item.icon)
@@ -258,8 +278,8 @@ function buildContext({ site, page, locale, nav, languages }) {
       otherName: languages.find((item) => item.code === otherEntry.code).name,
       url: localeUrl(otherEntry.code, page.path)
     },
-    fontPreload: locale === 'ar' ? '/fonts/readex-pro-arabic.woff2' : '/fonts/readex-pro-latin.woff2',
-    fontFamilyLabel: locale === 'ar' ? 'Readex Pro Arabic' : 'Readex Pro Latin',
+    fontPreload: locale === 'ar' ? '/fonts/plex-arabic-400.woff2' : '/fonts/plex-latin-400.woff2',
+    displayPreload: locale === 'ar' ? '/fonts/amiri-arabic-400.woff2' : '/fonts/amiri-latin-400.woff2',
     csp: buildCsp(site),
     favicon,
     themeColor: (site.theme && site.theme.ink) || '#0f1d2a',
@@ -271,7 +291,8 @@ function buildContext({ site, page, locale, nav, languages }) {
 function main() {
   const site = loadSite(root);
   const pages = loadPages(root);
-  validate(site, pages);
+  const areas = readJson(path.join(root, 'content', 'practice-areas.json'));
+  validate(site, pages, areas);
 
   const languages = site.locales.map((entry) => ({ code: entry.code, name: entry.name }));
   const orderedPages = [...pages].sort((a, b) => (a.order || 0) - (b.order || 0) || a.path.localeCompare(b.path));
@@ -284,7 +305,8 @@ function main() {
         page,
         locale: entry.code,
         nav: site.nav,
-        languages
+        languages,
+        areas
       });
       context.body = engine.render(`pages/${page.template}.html`, context);
       const html = engine.render('layouts/base.html', context);
@@ -312,7 +334,9 @@ function main() {
     description: localize(site.brand.tagline, site.defaultLocale),
     target: localeUrl(site.defaultLocale, '/'),
     fontPreload:
-      site.defaultLocale === 'ar' ? '/fonts/readex-pro-arabic.woff2' : '/fonts/readex-pro-latin.woff2'
+      site.defaultLocale === 'ar' ? '/fonts/plex-arabic-400.woff2' : '/fonts/plex-latin-400.woff2',
+    displayPreload:
+      site.defaultLocale === 'ar' ? '/fonts/amiri-arabic-400.woff2' : '/fonts/amiri-latin-400.woff2'
   };
   writeFile(path.join(root, 'index.html'), engine.render('root-redirect.html', redirectContext));
 

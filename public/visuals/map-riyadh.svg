@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrated map of Al Olaya</title>
+  <desc id="desc">A stylised ivory and green map of the Al Olaya district in Riyadh with gold roads, a marker for the office and a north arrow.</desc>
+  <defs>
+    <pattern id="blocks" width="70" height="70" patternUnits="userSpaceOnUse">
+      <rect width="70" height="70" fill="#f4f0e6"/>
+      <rect x="9" y="9" width="52" height="52" fill="#e7e1d3" opacity="0.55"/>
+    </pattern>
+    <linearGradient id="pin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c6a96f"/>
+      <stop offset="1" stop-color="#8a6b35"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="700" fill="#f4f0e6"/>
+  <rect width="900" height="700" fill="url(#blocks)"/>
+
+  <g fill="#dfe6d8" stroke="#c3cdbb" stroke-width="0.6" opacity="0.8">
+    <path d="M48 470h154v92H48Z"/>
+    <path d="M650 82h180v120H650Z"/>
+    <path d="M728 456h124v150H728Z"/>
+    <path d="M110 132h110v84H110Z"/>
+  </g>
+
+  <g fill="#faf7ef" stroke="#c9bda6" stroke-width="0.7">
+    <path d="M0 246h900v26H0Z"/>
+    <path d="M0 392h900v22H0Z"/>
+    <path d="M0 560h900v30H0Z"/>
+    <path d="M286 0h30v700h-30Z"/>
+    <path d="M520 0h24v700h-24Z"/>
+    <path d="M736 0h22v700h-22Z"/>
+    <path d="M120 0h18v700h-18Z"/>
+  </g>
+
+  <g fill="none" stroke="#b7a785" stroke-width="2.4">
+    <path d="M334 700C330 566 350 448 420 354c62-84 156-132 270-140"/>
+    <path d="M0 640c128-16 232-52 306-112 44-36 74-80 92-134"/>
+  </g>
+
+  <g fill="none" stroke="#d6c9b1" stroke-width="1">
+    <path d="M0 314h900M0 478h900M0 610h900M190 0v700M390 0v700M610 0v700M810 0v700"/>
+    <path d="M0 280h900M0 352h900M0 430h900M0 520h900M0 580h900"/>
+  </g>
+
+  <g fill="none" stroke="#9c7c45" stroke-width="1.6" opacity="0.7">
+    <path d="M60 682 840 24"/>
+    <path d="M72 694 852 36"/>
+  </g>
+
+  <g fill="none" stroke="#c6a96f" stroke-width="1" opacity="0.5" stroke-dasharray="5 6">
+    <path d="M120 620h290v-96h240V330"/>
+    <path d="M300 560v-80h170"/>
+  </g>
+
+  <g font-family="'IBM Plex Sans Arabic', 'Segoe UI', sans-serif" fill="#5f665f">
+    <text x="452" y="232" text-anchor="middle" font-size="26" fill="#10231c" opacity="0.8">حي العليا</text>
+    <text x="452" y="258" text-anchor="middle" font-size="12" opacity="0.7">Al Olaya</text>
+    <text x="150" y="206" font-size="12">التحلية</text>
+    <text x="636" y="350" font-size="12">طريق الملك فهد</text>
+    <text x="596" y="374" font-size="9" opacity="0.7">King Fahd Road</text>
+    <text x="72" y="404" font-size="11">الرياض</text>
+    <text x="72" y="422" font-size="8" opacity="0.7">Riyadh</text>
+  </g>
+
+  <g transform="translate(470 300)">
+    <circle r="66" fill="#9c7c45" opacity="0.08"/>
+    <circle r="44" fill="#9c7c45" opacity="0.12"/>
+    <circle r="24" fill="none" stroke="#9c7c45" stroke-width="1" opacity="0.5"/>
+    <path d="M0-34c-13 0-23 10-23 23 0 17 23 39 23 39s23-22 23-39c0-13-10-23-23-23Z" fill="url(#pin)" stroke="#f4f0e6" stroke-width="2"/>
+    <circle cy="-11" r="8" fill="#f4f0e6"/>
+    <path d="M-6-11h12M0-17v12" stroke="#9c7c45" stroke-width="1.4"/>
+    <text y="52" text-anchor="middle" font-family="'IBM Plex Sans Arabic', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#10231c">موقع المكتب</text>
+    <text y="68" text-anchor="middle" font-family="'IBM Plex Sans Arabic', 'Segoe UI', sans-serif" font-size="9" fill="#5f665f">Office location</text>
+  </g>
+
+  <g transform="translate(820 74)" fill="none" stroke="#10231c" stroke-width="1.1">
+    <path d="M0 44 10 0l10 44-10-8Z" fill="#10231c" stroke="none"/>
+    <path d="M10 44v-6"/>
+    <text x="10" y="-8" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#10231c" stroke="none">N</text>
+  </g>
+
+  <g transform="translate(58 600)" stroke="#10231c" fill="none">
+    <path d="M0 30h112" stroke-width="1.2"/>
+    <path d="M0 26v8M56 26v8M112 26v8" stroke-width="0.8"/>
+    <text x="0" y="20" font-family="'IBM Plex Sans Arabic', 'Segoe UI', sans-serif" font-size="9" fill="#5f665f" stroke="none">مقياس تقريبي</text>
+    <text x="116" y="34" font-family="'IBM Plex Sans Arabic', 'Segoe UI', sans-serif" font-size="9" fill="#5f665f" stroke="none">1 كم</text>
+  </g>
+
+  <rect x="20" y="20" width="860" height="660" fill="none" stroke="#9c7c45" stroke-width="1" opacity="0.55"/>
+  <rect x="28" y="28" width="844" height="644" fill="none" stroke="#9c7c45" stroke-width="0.5" opacity="0.3"/>
+</svg>

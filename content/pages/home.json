@@ -4,661 +4,389 @@
   "template": "home",
   "order": 1,
   "ar": {
-    "title": "نواة — استوديو للتصميم والتطوير الرقمي",
-    "description": "نواة استوديو مستقل يصمم هويات ومواقع وتجارب رقمية هادئة ودقيقة للعلامات الطموحة في السعودية والخليج.",
+    "title": "مكتب الراية للمحاماة والاستشارات القانونية | الرياض",
+    "description": "مكتب الراية للمحاماة والاستشارات القانونية في الرياض: استشارات قانونية وتمثيل قضائي وتحكيم في ثمانية مجالات، بخبرة تمتد منذ عام 1998.",
     "ogType": "website",
+    "bodyClass": "page-home",
     "jsonLd": {
       "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "نواة",
-      "alternateName": "Nawa",
-      "description": "استوديو مستقل للتصميم والتطوير الرقمي في الرياض.",
+      "@type": "LegalService",
+      "name": "مكتب الراية للمحاماة والاستشارات القانونية",
+      "alternateName": "Al-Raya Law Firm & Legal Consultancy",
+      "description": "مكتب محاماة واستشارات قانونية في الرياض، يقدم الاستشارات والتمثيل القضائي والتحكيم للأفراد والشركات.",
       "email": "info@example.com",
       "telephone": "+966500000000",
-      "priceRange": "Project based",
+      "foundingDate": "1998",
+      "founder": {
+        "@type": "Person",
+        "name": "خالد بن عبدالله الراشد",
+        "jobTitle": "الشريك المؤسس"
+      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "الرياض",
         "addressCountry": "SA"
       },
-      "areaServed": [
-        "SA",
-        "GCC"
-      ],
+      "areaServed": ["SA", "GCC"],
       "knowsAbout": [
-        "هوية العلامة",
-        "تصميم التجربة",
-        "تطوير المواقع"
+        "القانون التجاري",
+        "قانون العمل",
+        "العقارات",
+        "الأحوال الشخصية",
+        "الدفاع الجنائي",
+        "التحكيم",
+        "الشركات والعقود",
+        "الملكية الفكرية"
       ],
-      "sameAs": [
-        "https://www.instagram.com/",
-        "https://dribbble.com/",
-        "https://www.linkedin.com/"
-      ]
+      "priceRange": "Consultation by appointment",
+      "sameAs": ["https://www.linkedin.com/", "https://x.com/"]
     },
     "hero": {
-      "eyebrow": "استوديو مستقل · الرياض",
-      "titleBefore": "نصمم حضورًا رقميًا",
-      "titleAccent": "يليق بما تبنيه.",
-      "lead": "من الفكرة الأولى إلى الإطلاق، نعمل مع العلامات الطموحة على بناء هوية واضحة وموقع سريع وتجربة تترك أثرًا.",
-      "primary": {
-        "label": "لنبدأ مشروعك",
-        "href": "#contact"
+      "letterhead": {
+        "left": "الملف التعريفي · 2026",
+        "center": "مكتب محاماة واستشارات قانونية",
+        "right": "الرياض · المملكة العربية السعودية"
       },
-      "secondary": {
-        "label": "احجز مكالمة تعريفية",
-        "dialog": "call-sheet"
-      },
+      "eyebrow": "منذ عام 1998 · الرياض",
+      "titleLead": "الرأي الرصين يسبق المرافعة،",
+      "titleAccent": "والحق يُصاغ بعناية.",
+      "lead": "منذ عام 1998، يرافق مكتب الراية الأفراد والشركات في القضايا التجارية والعقارية والعمالية، وفي التحكيم وصياغة العقود، بمنهج يقوم على دراسة الوقائع، ووضوح الخيارات، والتوقيت الصحيح.",
+      "primary": "اطلب استشارة",
+      "secondary": "استعرض مجالات الممارسة",
       "image": {
-        "src": "/visuals/hero.svg",
-        "alt": "تكوين تجريدي بأقواس وخطوط رفيعة بألوان هوية نواة",
-        "width": 880,
-        "height": 960
+        "src": "/visuals/hero-legal.svg",
+        "alt": "رسم تحريري لمكتب محاماة: كتب قانونية وقلم حبر وخاتم شمعي داخل قوس ذهبي",
+        "width": 1000,
+        "height": 1200
       },
-      "badge": "متاح لمشاريع الربع الأول",
+      "caption": "من مكتبة المكتب: مرجع، وميزان، ومساحة للقراءة.",
       "stats": [
         {
-          "value": "12",
-          "label": "عامًا من الخبرة"
+          "value": "1998",
+          "label": "سنة التأسيس"
         },
         {
-          "value": "48",
-          "label": "مشروعًا أُطلق"
+          "value": "8",
+          "label": "مجالات ممارسة"
         },
         {
-          "value": "9",
-          "label": "قطاعات مختلفة"
+          "value": "600+",
+          "label": "ملف استشاري وقضائي"
         }
       ],
-      "disciplines": [
-        "استراتيجية",
-        "هوية",
-        "تجربة",
-        "تطوير",
-        "محتوى"
+      "values": [
+        "السرية قبل كل شيء",
+        "رأي مكتوب وواضح",
+        "تمثيل أمام المحاكم",
+        "تحكيم وتسوية"
       ]
     },
-    "services": {
-      "eyebrow": "ما نقدمه",
-      "title": "ثلاثة مسارات، ونتيجة واحدة: وضوح.",
-      "lead": "لا نضيف طبقات لا تحتاجها. نبني ما يخدم الفكرة، ونصقل التفاصيل حتى تصبح التجربة بديهية.",
-      "items": [
-        {
-          "number": "01",
-          "title": "استراتيجية العلامة",
-          "body": "نبدأ بالأسئلة الصحيحة: لمن نتحدث؟ وبمَ نختلف؟ ثم نحدد الصوت والوعد والموقع، ونحوّلها إلى نظام علامة قابل للنمو.",
-          "tags": "تموضع · صوت · هوية لفظية"
-        },
-        {
-          "number": "02",
-          "title": "تصميم التجربة",
-          "body": "نبني بنية الصفحات ومسار الزائر، ونصمم واجهات هادئة تقود إلى القرار من دون ضجيج.",
-          "tags": "بحث · مسارات · واجهات"
-        },
-        {
-          "number": "03",
-          "title": "تطوير المواقع",
-          "body": "كود نظيف وسريع، ونظام محتوى سهل التحرير، وتفاصيل تقنية لا يلاحظها الزائر إلا من خلال سلاسة الاستخدام.",
-          "tags": "أداء · إتاحة · تحرير"
-        }
-      ]
+    "areas": {
+      "eyebrow": "مجالات الممارسة",
+      "title": "ثمانية مجالات، ومنهج واحد: الدرس قبل الرأي.",
+      "lead": "نعمل حيث تتقاطع الحياة التجارية مع القانون: العقود والمنازعات، والعمل، والعقار، والأسرة، والدفاع الجنائي، والتحكيم، والشركات، والملكية الفكرية. لكل مجال فريق ومسار واضح.",
+      "linkLabel": "اقرأ المجالات الثمانية",
+      "footnote": "لكل مجال صفحة تفصيلية تشرح النطاق والحالات المعتادة وخطوات العمل."
     },
-    "work": {
-      "eyebrow": "مختارات",
-      "title": "أعمال صغيرة في حجمها، كبيرة في أثرها.",
-      "lead": "نماذج من مشاريعنا الأخيرة في الضيافة والتعليم والعطور والعقار.",
-      "filterLabel": "تصفية الأعمال حسب المجال",
-      "searchLabel": "ابحث في الأعمال",
-      "searchPlaceholder": "اسم المشروع أو المجال",
-      "statusTemplate": "الأعمال المعروضة: {n}",
-      "empty": "لا توجد أعمال تطابق هذا الاختيار.",
-      "openLabel": "عرض صورة مشروع",
-      "filters": [
-        {
-          "value": "all",
-          "label": "الكل"
-        },
-        {
-          "value": "identity",
-          "label": "هوية"
-        },
-        {
-          "value": "digital",
-          "label": "رقمي"
-        },
-        {
-          "value": "spaces",
-          "label": "مساحات"
-        }
+    "partner": {
+      "eyebrow": "كلمة الشريك المؤسس",
+      "title": "المحاماة ليست وعودًا؛ إنها مسؤولية تُثبت بالورق والوقت.",
+      "quote": "أفضل رأي قانوني هو الذي يصل قبل أن تتضاعف كلفة الخطأ، ويكون مكتوبًا بما يستطيع الموكل أن يقرأه ويقرر على أساسه.",
+      "body": "بدأ المكتب عام 1998 بمكتب صغير في الرياض، وبفكرة بسيطة: أن تُقرأ القضية كاملة قبل أن تُكتب أول مذكرة. اليوم نعمل مع منشآت وأفراد في ثمانية مجالات، ونحافظ على الطريقة نفسها: فريق صغير يعرف الملف، ووقت كافٍ للدرس، وموقف لا يتغير لأنه مبني على النص.",
+      "name": "خالد بن عبدالله الراشد",
+      "role": "الشريك المؤسس",
+      "facts": [
+        "محامٍ مرخص للمرافعة أمام جميع المحاكم",
+        "ماجستير القانون التجاري — جامعة لندن",
+        "عضو هيئة التحكيم التجاري",
+        "أكثر من 25 عامًا في الممارسة"
       ],
-      "items": [
-        {
-          "id": "rumman",
-          "title": "بيت الرمان",
-          "category": "هوية وضيافة",
-          "summary": "هوية دافئة لمطعم يحتفل بالموسم والمائدة المشتركة.",
-          "year": "2025",
-          "tags": [
-            "identity"
-          ],
-          "image": {
-            "src": "/visuals/work-rumman.svg",
-            "alt": "تكوين مستوحى من أقواس وأطباق بيت الرمان",
-            "width": 1200,
-            "height": 900
-          }
-        },
-        {
-          "id": "masar",
-          "title": "مسار",
-          "category": "منصة تعليمية",
-          "summary": "تجربة تعلّم هادئة تربط المتعلم بالمسار المناسب في ثلاث خطوات.",
-          "year": "2026",
-          "tags": [
-            "digital",
-            "identity"
-          ],
-          "image": {
-            "src": "/visuals/work-masar.svg",
-            "alt": "شبكة من النقاط والخطوط تمثل مسارات تعلّم متعددة",
-            "width": 1200,
-            "height": 900
-          }
-        },
-        {
-          "id": "nuha",
-          "title": "نُهى",
-          "category": "عطور",
-          "summary": "نظام بصري أنيق لدار عطور تجمع بين الحداثة والذاكرة.",
-          "year": "2024",
-          "tags": [
-            "identity"
-          ],
-          "image": {
-            "src": "/visuals/work-nuha.svg",
-            "alt": "زجاجة عطر مجردة بخطوط ذهبية على خلفية داكنة",
-            "width": 1200,
-            "height": 900
-          }
-        },
-        {
-          "id": "ufuq",
-          "title": "أفق",
-          "category": "عقار",
-          "summary": "موقع يعرض المشاريع السكنية بلغة معمارية واضحة وسريعة.",
-          "year": "2025",
-          "tags": [
-            "digital",
-            "spaces"
-          ],
-          "image": {
-            "src": "/visuals/work-ufuq.svg",
-            "alt": "خطوط معمارية لمبانٍ سكنية على خلفية رملية",
-            "width": 1200,
-            "height": 900
-          }
-        }
-      ]
-    },
-    "testimonials": {
-      "eyebrow": "قالوا عن العمل",
-      "title": "العلاقة جزء من التصميم.",
-      "prevLabel": "الشهادة السابقة",
-      "nextLabel": "الشهادة التالية",
-      "gotoLabel": "اذهب إلى الشهادة",
-      "items": [
-        {
-          "quote": "أخذونا من فكرة مرتبكة إلى علامة نعرف كيف نتحدث عنها. الفرق لم يكن في الشكل فقط، بل في وضوح القرار.",
-          "name": "لمى الفهد",
-          "role": "مؤسسة، بيت الرمان",
-          "initials": "ل"
-        },
-        {
-          "quote": "كان التعامل هادئًا ومنظمًا. وصلت كل مرحلة في وقتها، والنتيجة أسرع مما توقعنا.",
-          "name": "سامي الحربي",
-          "role": "مدير التطوير، أفق",
-          "initials": "س"
-        },
-        {
-          "quote": "لأول مرة نرى موقعنا يعبّر عن مستوى العمل داخل الاستوديو. التفاصيل الصغيرة هي ما يصنع الفرق.",
-          "name": "ريم القحطاني",
-          "role": "شريكة، نُهى",
-          "initials": "ر"
-        }
-      ]
-    },
-    "process": {
-      "eyebrow": "طريقة العمل",
-      "title": "ثلاث مراحل واضحة، بلا مفاجآت.",
-      "lead": "نعمل في دورات قصيرة، ونشارك ما نصنعه قبل أن يصبح نهائيًا. القرار يبقى لك، والتفاصيل مسؤوليتنا.",
-      "tabsLabel": "مراحل العمل",
-      "tabs": [
-        {
-          "number": "01",
-          "id": "discover",
-          "label": "الاستكشاف",
-          "title": "نفهم قبل أن نصمم.",
-          "body": "جلسة عمل واحدة تكفي للبدء: نراجع الأهداف والجمهور والمنافسين، ونحدد ما يجب أن تنجزه التجربة.",
-          "points": [
-            "ورشة اتجاه",
-            "مراجعة المحتوى",
-            "تحديد مؤشرات النجاح"
-          ]
-        },
-        {
-          "number": "02",
-          "id": "make",
-          "label": "التصميم والتطوير",
-          "title": "من الفكرة إلى نظام.",
-          "body": "نحوّل الاتجاه إلى واجهات ونظام علامة، ثم نبنيه بكود خفيف ومكوّنات قابلة لإعادة الاستخدام.",
-          "points": [
-            "نماذج تفاعلية",
-            "نظام تصميم",
-            "بناء واختبار"
-          ]
-        },
-        {
-          "number": "03",
-          "id": "launch",
-          "label": "الإطلاق",
-          "title": "نقيس، ثم نحسّن.",
-          "body": "نراجع الأداء والإتاحة قبل النشر، ونضع خطة تحسين أول شهر بعد الإطلاق.",
-          "points": [
-            "اختبارات الأجهزة",
-            "تحسين السرعة",
-            "تسليم وتدريب"
-          ]
-        }
-      ]
-    },
-    "contact": {
-      "eyebrow": "لنتحدث",
-      "title": "لديك مشروع في ذهنك؟",
-      "lead": "أخبرنا بالحد الأدنى. نرد خلال يوم عمل واحد بأسئلة أوضح وخطوة تالية.",
-      "form": {
-        "waIntro": "طلب جديد من موقع نواة",
-        "labels": {
-          "name": "الاسم",
-          "email": "البريد الإلكتروني",
-          "phone": "الجوال (اختياري)",
-          "message": "عن المشروع",
-          "consent": "أوافق على استخدام بياناتي للتواصل بشأن هذا الطلب فقط."
-        },
-        "placeholders": {
-          "name": "اسمك الكريم",
-          "email": "name@example.com",
-          "phone": "+966 50 000 0000",
-          "message": "ما الذي تبنيه؟ وما الخطوة التي تحتاجها الآن؟"
-        },
-        "submit": "أرسل الطلب عبر واتساب",
-        "note": "سيُفتح واتساب برسالة جاهزة. لا يُرسل بريد إلكتروني من هذا الموقع.",
-        "requiredNote": "الحقول المعلّمة بـ * مطلوبة.",
-        "errors": {
-          "required": "هذا الحقل مطلوب.",
-          "email": "تحقق من صيغة البريد الإلكتروني.",
-          "minlength": "أضف تفاصيل أكثر قليلًا.",
-          "consent": "يلزم تأكيد الموافقة للمتابعة.",
-          "send": "تعذر إرسال الطلب الآن. حاول مرة أخرى.",
-          "summary": "يرجى تصحيح الحقول المعلّمة."
-        },
-        "successTitle": "وصلنا طلبك.",
-        "successBody": "شكرًا لك. إن لم تُفتح نافذة واتساب، استخدم الرابط أدناه لإكمال المحادثة.",
-        "whatsappFallback": "فتح واتساب"
+      "image": {
+        "src": "/visuals/portrait-partner.svg",
+        "alt": "رسم خطي لمحامٍ بالزي السعودي داخل إطار ذهبي",
+        "width": 800,
+        "height": 1000
       },
-      "direct": {
-        "title": "أو تواصل مباشرة",
-        "note": "نجيب على الرسائل من الأحد إلى الخميس. للطلبات المستعجلة، واتساب أسرع.",
-        "mapLabel": "افتح الموقع في خرائط جوجل"
-      }
+      "caption": "المحامي خالد بن عبدالله الراشد"
     },
-    "sheet": {
-      "title": "مكالمة تعريفية، ٢٠ دقيقة.",
-      "lead": "نستمع إلى فكرتك، ونقرأ معًا ما إذا كان بإمكاننا المساعدة. بلا التزام.",
-      "note": "المواعيد من الأحد إلى الخميس، ٩ صباحًا – ٦ مساءً.",
-      "close": "إغلاق",
-      "options": [
+    "emblem": {
+      "eyebrow": "شعارنا",
+      "title": "علامة تُقرأ قبل أن تُشرح.",
+      "lead": "لم يأتِ الشعار من مكتب تصميم خارجي، بل من أسئلة طرحناها على أنفسنا: ما الذي نحفظه، وما الذي ندافع عنه، وعلى أي أساس نقف؟",
+      "intro": "يتكوّن الشعار من أربعة خطوط: إطار يحفظ، وراية تدل، وميزان يوزن، وأساس يثبت. كل خط مرسوم بيد، وله معنى يمكن شرحه لموكل جديد في دقيقة.",
+      "replay": "أعد رسم الشعار",
+      "caption": "الشعار الرسمي للمكتب · رسم أصلي · 2026",
+      "layers": [
         {
-          "label": "واتساب",
-          "hint": "أسرع طريقة للبدء"
+          "number": "الخط 01",
+          "title": "الإطار",
+          "body": "قوس مدبب يحيط بالراية، مستوحى من أقواس العمارة السعودية. يمثل المكان الذي تُحفظ فيه الأمانة: مكتب لا يعد بما لا يستطيع إثباته، وعلاقة تُبنى على حدود واضحة."
         },
         {
-          "label": "هاتف",
-          "hint": "خلال ساعات العمل"
+          "number": "الخط 02",
+          "title": "الراية",
+          "body": "السارية والقماش المرفرف هما الاسم والموقف. أن تعرف من تمثل، وأن تبقى على اتجاه واحد حتى عندما يتغير الخصم أو تتغير الظروف."
         },
         {
-          "label": "بريد إلكتروني",
-          "hint": "للتفاصيل والملفات"
+          "number": "الخط 03",
+          "title": "الميزان",
+          "body": "العارضة والكفتان لا تعنيان أن كل دعوى متكافئة، بل أن كل وقائع تُوزن قبل أن يصدر الرأي. الميزان في الشعار رمز للدرس، لا للوعد بالنتيجة."
+        },
+        {
+          "number": "الخط 04",
+          "title": "الأساس",
+          "body": "خطان أفقيان يمثلان النص والقاعدة. ما لا يقوم على سند لا يثبت أمام القضاء، وما لا يُكتب بوضوح يضيع بين الاحتمالات."
+        }
+      ],
+      "footnote": "يتكرر الشعار في أوراق المكتب وبطاقة الزيارة والملف التعريفي، ويُطبع بالحجم نفسه في كل مرة."
+    },
+    "why": {
+      "eyebrow": "لماذا الراية",
+      "title": "ما نعد به، وما لا نعد به.",
+      "lead": "لا نبيع يقينًا لا يملكه أحد. نبيع طريقة عمل تجعل القرار مبنيًا على معلومة، والموقف مبنيًا على نص.",
+      "principles": [
+        {
+          "number": "المبدأ 01",
+          "title": "درسٌ قبل الرأي",
+          "body": "لا نعطي رأيًا سريعًا في الهاتف. نقرأ المستند، ونفهم التسلسل، ثم نكتب رأيًا يعرف الموكل ما فيه وما ليس فيه."
+        },
+        {
+          "number": "المبدأ 02",
+          "title": "لغة تُفهم",
+          "body": "نشرح الخيارات بلغة واضحة، ونفصل بين ما هو حق وما هو احتمال. القرار يبقى للموكل، لكنه قرار يعرف كلفته."
+        },
+        {
+          "number": "المبدأ 03",
+          "title": "سرية تحمي الثقة",
+          "body": "نحدد من يطلع على الملف، ونحفظ المستندات، ونستخدم المراسلات الآمنة. السرية ليست وعدًا في العقد فقط، بل إجراء يومي."
         }
       ]
+    },
+    "insights": {
+      "eyebrow": "من دفتر المكتب",
+      "title": "قراءات قصيرة، قبل أن تصبح مسألة.",
+      "lead": "ثلاث ملاحظات نعود إليها كثيرًا في اللقاء الأول. ليست استشارة، لكنها بداية للأسئلة الصحيحة.",
+      "items": [
+        {
+          "number": "01",
+          "question": "قبل توقيع عقد تجاري: ثلاثة بنود تستحق القراءة مرتين",
+          "body": "نطاق العمل، وآلية الدفع، وطريقة حل الخلاف. أكثر النزاعات لا تبدأ من بند غامض واحد، بل من ثلاثة بنود لم تُقرأ معًا. قبل التوقيع، اسأل: ماذا يُسلّم، ومتى يُدفع، ومن يفصل إذا اختلفنا؟",
+          "note": "اقرأ العقد كسلسلة واحدة، لا كبنود منفصلة."
+        },
+        {
+          "number": "02",
+          "question": "نهاية الخدمة ليست رقمًا واحدًا",
+          "body": "مكافأة نهاية الخدمة ليست كل المستحقات. قد تُضاف إليها رواتب متأخرة، وبدل إجازات غير مستخدمة، وتذاكر أو مستحقات تعاقدية. الحساب الصحيح يبدأ من العقد وسجل الرواتب، لا من تقدير شفهي.",
+          "note": "احتفظ بكشوف الرواتب وسجل الإجازات طوال العلاقة."
+        },
+        {
+          "number": "03",
+          "question": "العلامة التجارية ليست شعارًا فقط",
+          "body": "العلامة تشمل الاسم والرمز واللون والصوت أحيانًا. تسجيل الشعار دون تسجيل الاسم في الفئات الصحيحة قد يترك ثغرة. الفحص قبل الإطلاق أرخص من معالجة اعتراض بعده.",
+          "note": "ابدأ بفحص العلامة قبل طباعة أول منتج."
+        }
+      ],
+      "disclaimer": "هذه الملاحظات للتوعية العامة، ولا تُعد استشارة قانونية. تختلف النتائج بحسب الوقائع والمستندات."
+    },
+    "consult": {
+      "eyebrow": "الخطوة التالية",
+      "title": "إذا كان القرار مهمًا، فابدأ بمشورة واضحة.",
+      "lead": "أرسل ملخصًا قصيرًا لموضوع الاستشارة، ونرد خلال يوم عمل واحد لتحديد الموعد والمستندات المطلوبة. للطلبات العاجلة، الهاتف أسرع.",
+      "primary": "اطلب استشارة",
+      "secondary": "اتصل بالمكتب"
     }
   },
   "en": {
-    "title": "Nawa — A design and build studio",
-    "description": "Nawa is an independent studio designing calm, precise identities, websites and digital experiences for ambitious brands in Saudi Arabia and the Gulf.",
+    "title": "Al-Raya Law Firm & Legal Consultancy | Riyadh",
+    "description": "Al-Raya Law Firm & Legal Consultancy in Riyadh: legal advice, litigation and arbitration across eight practice areas, with experience since 1998.",
     "ogType": "website",
+    "bodyClass": "page-home",
     "jsonLd": {
       "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "Nawa",
-      "alternateName": "نواة",
-      "description": "An independent design and build studio based in Riyadh.",
+      "@type": "LegalService",
+      "name": "Al-Raya Law Firm & Legal Consultancy",
+      "alternateName": "مكتب الراية للمحاماة والاستشارات القانونية",
+      "description": "A law firm and legal consultancy in Riyadh providing advice, litigation and arbitration for individuals and companies.",
       "email": "info@example.com",
       "telephone": "+966500000000",
-      "priceRange": "Project based",
+      "foundingDate": "1998",
+      "founder": {
+        "@type": "Person",
+        "name": "Khalid A. Al-Rashed",
+        "jobTitle": "Founding Partner"
+      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Riyadh",
         "addressCountry": "SA"
       },
-      "areaServed": [
-        "SA",
-        "GCC"
-      ],
+      "areaServed": ["SA", "GCC"],
       "knowsAbout": [
-        "Brand strategy",
-        "Experience design",
-        "Website development"
+        "Commercial law",
+        "Employment law",
+        "Real estate",
+        "Family law",
+        "Criminal defence",
+        "Arbitration",
+        "Companies and contracts",
+        "Intellectual property"
       ],
-      "sameAs": [
-        "https://www.instagram.com/",
-        "https://dribbble.com/",
-        "https://www.linkedin.com/"
-      ]
+      "priceRange": "Consultation by appointment",
+      "sameAs": ["https://www.linkedin.com/", "https://x.com/"]
     },
     "hero": {
-      "eyebrow": "Independent studio · Riyadh",
-      "titleBefore": "A digital presence",
-      "titleAccent": "worthy of what you build.",
-      "lead": "From the first idea to launch, we help ambitious brands shape a clear identity, a fast website and an experience that stays with people.",
-      "primary": {
-        "label": "Start a project",
-        "href": "#contact"
+      "letterhead": {
+        "left": "Firm profile · 2026",
+        "center": "Law firm and legal consultancy",
+        "right": "Riyadh · Kingdom of Saudi Arabia"
       },
-      "secondary": {
-        "label": "Book an intro call",
-        "dialog": "call-sheet"
-      },
+      "eyebrow": "Established 1998 · Riyadh",
+      "titleLead": "Sound counsel comes before argument;",
+      "titleAccent": "rights are framed with care.",
+      "lead": "Since 1998, Al-Raya has advised individuals and companies on commercial, property and employment matters, arbitration and contract drafting — with a method built on examining the facts, clarifying the options and choosing the right moment.",
+      "primary": "Request a consultation",
+      "secondary": "Explore practice areas",
       "image": {
-        "src": "/visuals/hero.svg",
-        "alt": "An abstract composition of arches and fine lines in the Nawa brand palette",
-        "width": 880,
-        "height": 960
+        "src": "/visuals/hero-legal.svg",
+        "alt": "A fine-line illustration of a law office: legal books, a fountain pen and a wax seal within a gold arch",
+        "width": 1000,
+        "height": 1200
       },
-      "badge": "Open for first-quarter projects",
+      "caption": "From the office library: a reference, a balance and room to read.",
       "stats": [
         {
-          "value": "12",
-          "label": "years of practice"
+          "value": "1998",
+          "label": "Year established"
         },
         {
-          "value": "48",
-          "label": "projects launched"
+          "value": "8",
+          "label": "Practice areas"
         },
         {
-          "value": "9",
-          "label": "different sectors"
+          "value": "600+",
+          "label": "Advisory and court files"
         }
       ],
-      "disciplines": [
-        "Strategy",
-        "Identity",
-        "Experience",
-        "Development",
-        "Content"
+      "values": [
+        "Confidentiality first",
+        "Written, clear advice",
+        "Representation in court",
+        "Arbitration and settlement"
       ]
     },
-    "services": {
-      "eyebrow": "What we do",
-      "title": "Three paths, one outcome: clarity.",
-      "lead": "We don't add layers you don't need. We build what serves the idea, then refine the details until the experience feels obvious.",
-      "items": [
-        {
-          "number": "01",
-          "title": "Brand strategy",
-          "body": "We start with the right questions: who are we speaking to, and how are we different? Then we define the voice, the promise and the position as a brand system that can grow.",
-          "tags": "Positioning · Voice · Verbal identity"
-        },
-        {
-          "number": "02",
-          "title": "Experience design",
-          "body": "We shape the page structure and the visitor's path, then design calm interfaces that lead to a decision without noise.",
-          "tags": "Research · Journeys · Interfaces"
-        },
-        {
-          "number": "03",
-          "title": "Website development",
-          "body": "Clean, fast code, a content system your team can edit, and technical details the visitor only notices through how smooth everything feels.",
-          "tags": "Performance · Accessibility · Editing"
-        }
-      ]
+    "areas": {
+      "eyebrow": "Practice areas",
+      "title": "Eight areas, one method: study before opinion.",
+      "lead": "We work where commercial life meets the law: contracts and disputes, employment, property, family, criminal defence, arbitration, companies and intellectual property. Each area has a clear team and path.",
+      "linkLabel": "Read all eight areas",
+      "footnote": "Each area has a detailed page covering its scope, typical matters and process."
     },
-    "work": {
-      "eyebrow": "Selected work",
-      "title": "Small in size, large in effect.",
-      "lead": "A few recent projects across hospitality, education, fragrance and property.",
-      "filterLabel": "Filter work by discipline",
-      "searchLabel": "Search work",
-      "searchPlaceholder": "Project or discipline",
-      "statusTemplate": "Projects shown: {n}",
-      "empty": "No work matches this selection.",
-      "openLabel": "View project image",
-      "filters": [
-        {
-          "value": "all",
-          "label": "All"
-        },
-        {
-          "value": "identity",
-          "label": "Identity"
-        },
-        {
-          "value": "digital",
-          "label": "Digital"
-        },
-        {
-          "value": "spaces",
-          "label": "Spaces"
-        }
+    "partner": {
+      "eyebrow": "A word from the founding partner",
+      "title": "Law is not a promise; it is a responsibility proved by paper and time.",
+      "quote": "The best legal opinion arrives before the cost of a mistake multiplies, and is written so the client can read it, understand it and decide on that basis.",
+      "body": "The firm began in 1998 as a small office in Riyadh, with a simple idea: read the whole case before writing the first memorandum. Today we act for companies and individuals across eight practice areas, keeping the same method: a small team that knows the file, enough time to study it, and a position that does not shift because it rests on the text.",
+      "name": "Khalid A. Al-Rashed",
+      "role": "Founding Partner",
+      "facts": [
+        "Licensed to plead before all courts",
+        "LL.M in Commercial Law — University of London",
+        "Member of the Commercial Arbitration Panel",
+        "More than 25 years in practice"
       ],
-      "items": [
-        {
-          "id": "rumman",
-          "title": "Bayt Al Rumman",
-          "category": "Identity & hospitality",
-          "summary": "A warm identity for a restaurant that celebrates the season and the shared table.",
-          "year": "2025",
-          "tags": [
-            "identity"
-          ],
-          "image": {
-            "src": "/visuals/work-rumman.svg",
-            "alt": "A composition inspired by the arches and plates of Bayt Al Rumman",
-            "width": 1200,
-            "height": 900
-          }
-        },
-        {
-          "id": "masar",
-          "title": "Masar",
-          "category": "Learning platform",
-          "summary": "A calm learning experience that connects each learner to the right path in three steps.",
-          "year": "2026",
-          "tags": [
-            "digital",
-            "identity"
-          ],
-          "image": {
-            "src": "/visuals/work-masar.svg",
-            "alt": "A network of dots and lines representing multiple learning paths",
-            "width": 1200,
-            "height": 900
-          }
-        },
-        {
-          "id": "nuha",
-          "title": "Nuha",
-          "category": "Fragrance",
-          "summary": "A refined visual system for a fragrance house that holds modernity and memory together.",
-          "year": "2024",
-          "tags": [
-            "identity"
-          ],
-          "image": {
-            "src": "/visuals/work-nuha.svg",
-            "alt": "An abstract perfume bottle drawn in gold lines on a dark ground",
-            "width": 1200,
-            "height": 900
-          }
-        },
-        {
-          "id": "ufuq",
-          "title": "Ufuq",
-          "category": "Property",
-          "summary": "A website that presents residential projects in a clear, quick architectural language.",
-          "year": "2025",
-          "tags": [
-            "digital",
-            "spaces"
-          ],
-          "image": {
-            "src": "/visuals/work-ufuq.svg",
-            "alt": "Architectural lines of residential buildings on a sand-coloured ground",
-            "width": 1200,
-            "height": 900
-          }
-        }
-      ]
-    },
-    "testimonials": {
-      "eyebrow": "In their words",
-      "title": "The relationship is part of the design.",
-      "prevLabel": "Previous testimonial",
-      "nextLabel": "Next testimonial",
-      "gotoLabel": "Go to testimonial",
-      "items": [
-        {
-          "quote": "They took us from a muddled idea to a brand we know how to talk about. The difference wasn't only visual; it was the clarity of the decisions.",
-          "name": "Lama Al Fahad",
-          "role": "Founder, Bayt Al Rumman",
-          "initials": "L"
-        },
-        {
-          "quote": "The process was calm and organised. Every stage arrived on time, and the result was faster than we expected.",
-          "name": "Sami Al Harbi",
-          "role": "Development Director, Ufuq",
-          "initials": "S"
-        },
-        {
-          "quote": "For the first time, our website reflects the standard of the work inside the studio. The small details make the difference.",
-          "name": "Reem Al Qahtani",
-          "role": "Partner, Nuha",
-          "initials": "R"
-        }
-      ]
-    },
-    "process": {
-      "eyebrow": "How we work",
-      "title": "Three clear stages, no surprises.",
-      "lead": "We work in short cycles and share what we make before it becomes final. The decision stays with you; the details are our responsibility.",
-      "tabsLabel": "Stages of work",
-      "tabs": [
-        {
-          "number": "01",
-          "id": "discover",
-          "label": "Discovery",
-          "title": "We understand before we design.",
-          "body": "One working session is enough to begin: we review the goals, the audience and the competition, then define what the experience has to achieve.",
-          "points": [
-            "Direction workshop",
-            "Content review",
-            "Success measures"
-          ]
-        },
-        {
-          "number": "02",
-          "id": "make",
-          "label": "Design & build",
-          "title": "From idea to system.",
-          "body": "We turn the direction into interfaces and a brand system, then build it with light code and reusable components.",
-          "points": [
-            "Interactive prototypes",
-            "Design system",
-            "Build and test"
-          ]
-        },
-        {
-          "number": "03",
-          "id": "launch",
-          "label": "Launch",
-          "title": "Measure, then improve.",
-          "body": "We review performance and accessibility before publishing, then set a plan for the first month after launch.",
-          "points": [
-            "Device testing",
-            "Speed tuning",
-            "Handover and training"
-          ]
-        }
-      ]
-    },
-    "contact": {
-      "eyebrow": "Let's talk",
-      "title": "Have a project in mind?",
-      "lead": "Tell us the minimum. We reply within one working day with sharper questions and a next step.",
-      "form": {
-        "waIntro": "New enquiry from the Nawa website",
-        "labels": {
-          "name": "Name",
-          "email": "Email",
-          "phone": "Mobile (optional)",
-          "message": "About the project",
-          "consent": "I agree to my details being used to respond to this enquiry only."
-        },
-        "placeholders": {
-          "name": "Your name",
-          "email": "name@example.com",
-          "phone": "+966 50 000 0000",
-          "message": "What are you building, and what do you need next?"
-        },
-        "submit": "Send via WhatsApp",
-        "note": "WhatsApp will open with a prepared message. This site does not send email.",
-        "requiredNote": "Fields marked * are required.",
-        "errors": {
-          "required": "This field is required.",
-          "email": "Check the email address.",
-          "minlength": "Please add a little more detail.",
-          "consent": "Please confirm your consent to continue.",
-          "send": "The request could not be sent. Please try again.",
-          "summary": "Please correct the highlighted fields."
-        },
-        "successTitle": "Your request is on its way.",
-        "successBody": "Thank you. If WhatsApp did not open, use the link below to finish the conversation.",
-        "whatsappFallback": "Open WhatsApp"
+      "image": {
+        "src": "/visuals/portrait-partner.svg",
+        "alt": "A line-drawn portrait of a lawyer in Saudi formal dress within a gold frame",
+        "width": 800,
+        "height": 1000
       },
-      "direct": {
-        "title": "Or reach us directly",
-        "note": "We answer messages Sunday to Thursday. For urgent enquiries, WhatsApp is fastest.",
-        "mapLabel": "Open the location in Google Maps"
-      }
+      "caption": "Khalid A. Al-Rashed"
     },
-    "sheet": {
-      "title": "An intro call, 20 minutes.",
-      "lead": "We listen to the idea and read together whether we can help. No obligation.",
-      "note": "Times are Sunday to Thursday, 9 am – 6 pm.",
-      "close": "Close",
-      "options": [
+    "emblem": {
+      "eyebrow": "Our emblem",
+      "title": "A mark to be read before it is explained.",
+      "lead": "The emblem did not come from an outside studio. It came from questions we asked ourselves: what do we keep, what do we defend, and on what ground do we stand?",
+      "intro": "The mark is made of four lines: a frame that holds, a banner that declares, a balance that weighs, and a foundation that holds firm. Every line was drawn by hand and can be explained to a new client in a minute.",
+      "replay": "Draw the emblem again",
+      "caption": "The firm's official emblem · original drawing · 2026",
+      "layers": [
         {
-          "label": "WhatsApp",
-          "hint": "The fastest way to start"
+          "number": "Line 01",
+          "title": "The frame",
+          "body": "A pointed arch surrounding the banner, drawn from the arches of Saudi architecture. It stands for the place where trust is kept: an office that does not promise what it cannot prove, and a relationship built on clear limits."
         },
         {
-          "label": "Phone",
-          "hint": "During working hours"
+          "number": "Line 02",
+          "title": "The banner",
+          "body": "The pole and the moving cloth are the name and the position. To know whom you represent, and to keep one direction even when the opposing party or the circumstances change."
         },
         {
-          "label": "Email",
-          "hint": "For details and files"
+          "number": "Line 03",
+          "title": "The balance",
+          "body": "The beam and the two pans do not mean that every case is equal. They mean that every fact is weighed before an opinion is given. The balance stands for study, not for a promised result."
+        },
+        {
+          "number": "Line 04",
+          "title": "The foundation",
+          "body": "Two horizontal lines for the text and the rule. What has no support does not stand in court, and what is not written clearly is lost among possibilities."
+        }
+      ],
+      "footnote": "The mark repeats on the firm's letterhead, business card and profile, printed at the same size every time."
+    },
+    "why": {
+      "eyebrow": "Why Al-Raya",
+      "title": "What we promise, and what we do not.",
+      "lead": "We do not sell certainty that no one possesses. We sell a method that grounds the decision in information and the position in the text.",
+      "principles": [
+        {
+          "number": "Principle 01",
+          "title": "Study before opinion",
+          "body": "We do not give a quick opinion over the phone. We read the document, understand the sequence, then write advice that tells the client what it does and does not establish."
+        },
+        {
+          "number": "Principle 02",
+          "title": "Language that can be understood",
+          "body": "We explain the options clearly, separating what is a right from what is a possibility. The decision remains with the client, but it is a decision that knows its cost."
+        },
+        {
+          "number": "Principle 03",
+          "title": "Confidentiality that protects trust",
+          "body": "We define who may see the file, store documents securely and use safe channels. Confidentiality is not only a clause in the retainer; it is a daily procedure."
         }
       ]
+    },
+    "insights": {
+      "eyebrow": "From the firm's notebook",
+      "title": "Short readings, before a question becomes a matter.",
+      "lead": "Three notes we return to often in a first meeting. They are not legal advice, but they open the right questions.",
+      "items": [
+        {
+          "number": "01",
+          "question": "Before signing a commercial contract: three clauses worth reading twice",
+          "body": "Scope, payment and dispute resolution. Most disputes do not begin with one vague clause, but with three clauses that were never read together. Before signing, ask: what is delivered, when is it paid, and who decides if we disagree?",
+          "note": "Read the contract as one chain, not as separate clauses."
+        },
+        {
+          "number": "02",
+          "question": "End-of-service is not a single number",
+          "body": "The end-of-service award is not the whole entitlement. Unpaid salary, unused leave and contractual allowances may be added. A correct calculation starts from the contract and payroll record, not a verbal estimate.",
+          "note": "Keep payroll records and the leave log throughout the relationship."
+        },
+        {
+          "number": "03",
+          "question": "A trademark is more than a logo",
+          "body": "A mark includes the name, symbol, colour and sometimes sound. Registering a logo without the name in the right classes can leave a gap. A clearance search before launch is cheaper than an opposition after it.",
+          "note": "Search the mark before printing the first product."
+        }
+      ],
+      "disclaimer": "These notes are general information, not legal advice. Outcomes vary with the facts and documents."
+    },
+    "consult": {
+      "eyebrow": "Next step",
+      "title": "If the decision matters, begin with clear advice.",
+      "lead": "Send a short summary of the matter. We reply within one working day to set a time and confirm the documents needed. For urgent matters, call the office.",
+      "primary": "Request a consultation",
+      "secondary": "Call the office"
     }
   }
 }

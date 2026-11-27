@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Founding partner portrait</title>
+  <desc id="desc">A gold profile portrait in traditional Saudi headdress, set inside a deep green arch and a fine geometric frame.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#18372c"/>
+      <stop offset="1" stop-color="#0b1a14"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#e2cca0"/>
+      <stop offset="0.55" stop-color="#c6a96f"/>
+      <stop offset="1" stop-color="#96763e"/>
+    </linearGradient>
+    <pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0V46" fill="none" stroke="#c6a96f" stroke-width="0.5" opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="1000" fill="#ece5d7"/>
+  <path d="M58 1000V430C58 214 200 96 400 40C600 96 742 214 742 430V1000Z" fill="url(#bg)"/>
+  <rect x="58" y="40" width="684" height="960" fill="url(#grid)"/>
+
+  <g fill="none" stroke="#c6a96f" opacity="0.5">
+    <path d="M90 1000V438C90 238 222 128 400 78C578 128 710 238 710 438V1000" stroke-width="1"/>
+    <path d="M116 1000V446C116 260 240 158 400 112C560 158 684 260 684 446V1000" stroke-width="0.5"/>
+  </g>
+
+  <g opacity="0.2" fill="none" stroke="#c6a96f">
+    <circle cx="400" cy="470" r="292" stroke-width="0.8"/>
+    <circle cx="400" cy="470" r="252" stroke-width="0.5"/>
+    <path d="M400 178v584M108 470h584M194 264l412 412M606 264 194 676" stroke-width="0.4"/>
+  </g>
+
+  <g transform="translate(400 188)" fill="none" stroke="#c6a96f" opacity="0.9">
+    <path d="M0 0l14 40 40 14-40 14L0 108-14 68-54 54-14 40Z" stroke-width="1"/>
+    <circle r="7" stroke-width="0.7"/>
+  </g>
+
+  <g>
+    <path d="M250 1000C250 860 268 762 300 692C320 648 350 614 386 590L386 558C360 546 344 528 334 508C330 498 332 490 338 484C344 478 348 472 344 464C340 456 342 450 348 444C352 438 350 430 346 424C342 418 342 412 348 406C354 400 362 392 366 382C372 366 372 352 368 336C362 310 370 282 392 264C418 244 452 240 480 250C516 262 542 286 556 318C570 350 574 390 582 424C592 466 608 500 626 540C646 586 654 646 656 710C658 800 660 900 660 1000Z" fill="url(#gold)" opacity="0.94"/>
+    <path d="M250 1000C250 860 268 762 300 692C320 648 350 614 386 590L386 558C360 546 344 528 334 508C330 498 332 490 338 484C344 478 348 472 344 464C340 456 342 450 348 444C352 438 350 430 346 424C342 418 342 412 348 406C354 400 362 392 366 382C372 366 372 352 368 336C362 310 370 282 392 264C418 244 452 240 480 250C516 262 542 286 556 318C570 350 574 390 582 424C592 466 608 500 626 540C646 586 654 644 656 708C658 798 660 900 660 1000" fill="none" stroke="#f0e2c4" stroke-width="1.5" opacity="0.75"/>
+  </g>
+
+  <g fill="none" stroke="#10231c" stroke-linecap="round">
+    <path d="M394 330C448 308 520 308 566 336" stroke-width="13"/>
+    <path d="M396 354C450 332 522 332 568 360" stroke-width="8"/>
+    <path d="M394 330C448 308 520 308 566 336" stroke="#e2cca0" stroke-width="1.4" opacity="0.8"/>
+    <path d="M396 354C450 332 522 332 568 360" stroke="#e2cca0" stroke-width="1" opacity="0.7"/>
+
+    <path d="M470 252C492 300 512 356 532 414" stroke-width="2" opacity="0.55"/>
+    <path d="M506 258C530 310 550 370 568 432" stroke-width="2" opacity="0.55"/>
+    <path d="M552 318C590 380 612 462 624 548" stroke-width="2" opacity="0.55"/>
+    <path d="M620 500C644 610 652 780 652 960" stroke-width="2" opacity="0.5"/>
+    <path d="M600 430C628 520 638 660 640 820" stroke-width="1.4" opacity="0.4"/>
+
+    <path d="M350 376C362 370 376 370 388 378" stroke-width="2" opacity="0.6"/>
+    <path d="M356 392C364 388 374 388 382 392" stroke-width="1.5" opacity="0.55"/>
+    <path d="M404 300C400 342 400 390 406 438" stroke-width="1.1" opacity="0.28"/>
+    <path d="M370 424C380 448 384 470 392 490C402 514 426 530 452 540" stroke-width="2" opacity="0.55"/>
+    <path d="M374 444C392 470 414 486 442 494" stroke-width="1.4" opacity="0.35"/>
+    <path d="M442 532C454 556 458 580 458 604" stroke-width="2" opacity="0.55"/>
+
+    <path d="M388 594C430 622 480 634 528 620" stroke-width="2" opacity="0.6"/>
+    <path d="M398 610C410 690 410 840 402 1000" stroke-width="1.6" opacity="0.55"/>
+    <path d="M470 632C500 660 520 710 532 760" stroke-width="1.6" opacity="0.45"/>
+    <path d="M302 730C360 772 440 786 512 770C560 758 600 734 630 698" stroke-width="2" opacity="0.5"/>
+    <path d="M296 758C358 802 442 816 516 798C566 786 608 760 642 722" stroke-width="1" opacity="0.35"/>
+    <path d="M420 636C444 648 466 650 490 644" stroke-width="1.2" opacity="0.5"/>
+  </g>
+
+  <g fill="none" stroke="#c6a96f" opacity="0.55">
+    <path d="M58 916h684M84 946h632" stroke-width="0.7"/>
+    <path d="M58 1000h684" stroke-width="1.2"/>
+  </g>
+
+  <g fill="#f0e2c4" opacity="0.9">
+    <circle cx="414" cy="300" r="2"/>
+    <circle cx="436" cy="318" r="1.4"/>
+  </g>
+</svg>

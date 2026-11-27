@@ -1,0 +1,157 @@
+<section class="profile-page" aria-labelledby="profile-title">
+  <div class="container">
+    <div class="profile-toolbar">
+      <div>
+        <p class="eyebrow">{{toolbar.eyebrow}}</p>
+        <h1 id="profile-title" class="page-title">{{toolbar.title}}</h1>
+        <p>{{toolbar.lead}}</p>
+      </div>
+      <div class="profile-actions">
+        <button class="btn btn-solid" type="button" data-print>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 8V4h10v4"/><rect x="4" y="8" width="16" height="8" rx="1"/><path d="M7 16h10v4H7z"/></svg>
+          {{toolbar.printLabel}}
+        </button>
+        <a class="btn btn-outline" href="/{{locale}}/contact/">{{toolbar.contactLabel}}</a>
+      </div>
+    </div>
+
+    <article class="a4-sheet" aria-label="{{doc.title}}">
+      <header class="doc-letterhead">
+        <span class="doc-emblem">{{{site.brand.logoMark}}}</span>
+        <div>
+          <span class="doc-firm-name">{{site.brand.name}}</span>
+          <span class="doc-firm-sub">{{site.brand.legalName}}</span>
+          <span class="doc-firm-sub">{{site.contacts.address}} · {{site.contacts.phoneDisplay}} · {{site.contacts.email}}</span>
+        </div>
+        <div class="doc-ref">
+          <strong>{{doc.refLabel}}</strong>
+          <span>{{doc.refYear}}</span>
+        </div>
+      </header>
+
+      <div class="doc-rule" aria-hidden="true"><span></span></div>
+
+      <h2 class="doc-title">{{doc.title}}</h2>
+      <p class="doc-subtitle">{{doc.subtitle}}</p>
+
+      <section class="doc-section">
+        <h3>{{doc.aboutHeading}}</h3>
+        <div class="doc-prose">
+          {{#each doc.about}}
+          <p>{{this}}</p>
+          {{/each}}
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h3>{{doc.factsHeading}}</h3>
+        <dl class="doc-facts">
+          {{#each doc.facts}}
+          <div class="doc-fact">
+            <dt>{{label}}</dt>
+            <dd>{{value}}</dd>
+          </div>
+          {{/each}}
+        </dl>
+      </section>
+
+      <section class="doc-section">
+        <h3>{{doc.partnerHeading}}</h3>
+        <div class="doc-partner">
+          <div class="doc-portrait">
+            <img src="{{doc.partnerImage.src}}" alt="{{doc.partnerImage.alt}}" width="{{doc.partnerImage.width}}" height="{{doc.partnerImage.height}}" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <h4>{{doc.partnerName}}</h4>
+            <p class="doc-partner-role">{{doc.partnerRole}}</p>
+            <div class="doc-prose">
+              {{#each doc.partnerBio}}
+              <p>{{this}}</p>
+              {{/each}}
+            </div>
+          </div>
+        </div>
+
+        <div class="doc-two-col">
+          <div>
+            <h4 class="doc-subhead">{{doc.cv.educationTitle}}</h4>
+            <ul class="doc-list">
+              {{#each doc.cv.education}}
+              <li>{{this}}</li>
+              {{/each}}
+            </ul>
+          </div>
+          <div>
+            <h4 class="doc-subhead">{{doc.cv.admissionsTitle}}</h4>
+            <ul class="doc-list">
+              {{#each doc.cv.admissions}}
+              <li>{{this}}</li>
+              {{/each}}
+            </ul>
+          </div>
+        </div>
+
+        <h4 class="doc-subhead">{{doc.cv.experienceTitle}}</h4>
+        <ul class="doc-timeline">
+          {{#each doc.cv.experience}}
+          <li>
+            <time>{{period}}</time>
+            <div>
+              <strong>{{role}}</strong>
+              <span>{{place}} — {{note}}</span>
+            </div>
+          </li>
+          {{/each}}
+        </ul>
+
+        <div class="doc-two-col">
+          <div>
+            <h4 class="doc-subhead">{{doc.cv.notableTitle}}</h4>
+            <ul class="doc-list">
+              {{#each doc.cv.notable}}
+              <li>{{this}}</li>
+              {{/each}}
+            </ul>
+          </div>
+          <div>
+            <h4 class="doc-subhead">{{doc.cv.membershipsTitle}}</h4>
+            <ul class="doc-list">
+              {{#each doc.cv.memberships}}
+              <li>{{this}}</li>
+              {{/each}}
+            </ul>
+            <h4 class="doc-subhead">{{doc.cv.languagesTitle}}</h4>
+            <ul class="doc-list">
+              {{#each doc.cv.languages}}
+              <li>{{this}}</li>
+              {{/each}}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h3>{{doc.teamHeading}}</h3>
+        <p class="doc-prose">{{doc.teamLead}}</p>
+        <div class="doc-team">
+          {{#each doc.team}}
+          <div class="doc-member">
+            <span class="doc-initials" aria-hidden="true">{{initials}}</span>
+            <div>
+              <strong>{{name}}</strong>
+              <span>{{role}} — {{focus}}</span>
+            </div>
+          </div>
+          {{/each}}
+        </div>
+      </section>
+
+      <footer class="doc-footer">
+        <span>{{doc.footerLine}}</span>
+        <span>{{doc.footerNote}}</span>
+      </footer>
+    </article>
+
+    <p class="profile-footnote">{{printNote}}</p>
+  </div>
+</section>

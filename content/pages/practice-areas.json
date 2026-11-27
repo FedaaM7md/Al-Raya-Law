@@ -1,0 +1,96 @@
+{
+  "key": "practice",
+  "path": "/practice-areas/",
+  "template": "practice-areas",
+  "order": 2,
+  "ar": {
+    "title": "مجالات الممارسة | مكتب الراية للمحاماة",
+    "description": "ثمانية مجالات ممارسة في مكتب الراية: القانون التجاري، العمل، العقار، الأسرة، الدفاع الجنائي، التحكيم، الشركات، والملكية الفكرية.",
+    "ogType": "website",
+    "bodyClass": "page-practice",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "مجالات الممارسة — مكتب الراية",
+      "description": "نطاق عمل مكتب الراية في ثمانية مجالات قانونية، مع خطوات العمل والأسئلة المتكررة.",
+      "about": {
+        "@type": "LegalService",
+        "name": "مكتب الراية للمحاماة والاستشارات القانونية",
+        "areaServed": "SA"
+      }
+    },
+    "hero": {
+      "eyebrow": "مجالات الممارسة",
+      "title": "ثمانية أبواب، وطريقة واحدة في العمل.",
+      "lead": "لكل مجال لغته ومستنداته ومواعيده. جمعنا هنا النطاق الذي نغطيه، ونماذج من الحالات التي نعمل عليها، وخطوات العمل، وأسئلة تتكرر في اللقاء الأول.",
+      "asideLabel": "كيف تقرأ هذه الصفحة",
+      "asideText": "ثمانية أقسام متصلة. يمكنك الانتقال من الفهرس إلى المجال الذي يخصك، أو قراءتها بالترتيب.",
+      "asideItems": [
+        "نطاق واضح لكل مجال",
+        "خطوات عمل من ثلاث مراحل",
+        "أسئلة متكررة في نهاية كل قسم"
+      ]
+    },
+    "index": {
+      "title": "فهرس المجالات",
+      "note": "تستخدم الروابط نفس أرقام الصفحة، ويمكن مشاركة رابط المجال مباشرة."
+    },
+    "scopeTitle": "ما نقدمه",
+    "casesTitle": "من الحالات التي نعمل عليها",
+    "processTitle": "خطوات العمل",
+    "faqLabel": "أسئلة متكررة",
+    "areaCta": "اطلب استشارة في هذا المجال",
+    "closing": {
+      "eyebrow": "لم تجد ما تبحث عنه؟",
+      "title": "اكتب لنا وصفًا قصيرًا للمسألة، وسنحدد إن كانت تدخل في نطاق عملنا.",
+      "lead": "لا نستقبل كل ملف. إذا كانت المسألة خارج خبرتنا، نوضح ذلك ونرشد إلى الجهة الأنسب حين نستطيع.",
+      "primary": "اطلب استشارة",
+      "secondary": "اتصل بالمكتب"
+    }
+  },
+  "en": {
+    "title": "Practice areas | Al-Raya Law Firm",
+    "description": "Eight practice areas at Al-Raya: commercial law, employment, property, family, criminal defence, arbitration, companies and intellectual property.",
+    "ogType": "website",
+    "bodyClass": "page-practice",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Practice areas — Al-Raya",
+      "description": "The scope of Al-Raya's work across eight legal areas, with process and frequently asked questions.",
+      "about": {
+        "@type": "LegalService",
+        "name": "Al-Raya Law Firm & Legal Consultancy",
+        "areaServed": "SA"
+      }
+    },
+    "hero": {
+      "eyebrow": "Practice areas",
+      "title": "Eight doors, one way of working.",
+      "lead": "Each area has its own language, documents and timetable. Here we set out the scope we cover, examples of the matters we handle, how we work and the questions that recur in a first meeting.",
+      "asideLabel": "How to read this page",
+      "asideText": "Eight connected sections. Move from the index to the area that concerns you, or read them in order.",
+      "asideItems": [
+        "A clear scope for each area",
+        "A three-stage process",
+        "Frequently asked questions at the end of each section"
+      ]
+    },
+    "index": {
+      "title": "Index of areas",
+      "note": "The links use the same anchors as the page, so an area can be shared directly."
+    },
+    "scopeTitle": "What we do",
+    "casesTitle": "Matters we work on",
+    "processTitle": "How we work",
+    "faqLabel": "Frequently asked",
+    "areaCta": "Request a consultation in this area",
+    "closing": {
+      "eyebrow": "Not sure this is your area?",
+      "title": "Send a short description and we will say whether it falls within our work.",
+      "lead": "We do not take every file. If a matter is outside our experience, we say so and, where we can, point to the right place.",
+      "primary": "Request a consultation",
+      "secondary": "Call the office"
+    }
+  }
+}

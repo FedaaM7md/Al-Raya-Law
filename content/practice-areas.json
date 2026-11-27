@@ -1,0 +1,962 @@
+[
+  {
+    "id": "commercial",
+    "number": "01",
+    "title": {
+      "ar": "القانون التجاري والمنازعات التجارية",
+      "en": "Commercial law and commercial disputes"
+    },
+    "summary": {
+      "ar": "العقود التجارية، والمطالبات المالية، والمنازعات أمام المحاكم التجارية.",
+      "en": "Commercial contracts, financial claims and litigation before the commercial courts."
+    },
+    "kicker": {
+      "ar": "المجال الأول · التجارة والمال",
+      "en": "Practice one · Trade and finance"
+    },
+    "intro": {
+      "ar": "نراجع العلاقة التجارية قبل أن تتحول إلى نزاع: نصيغ العقود، ونضبط الضمانات، وندير المطالبات. وعندما يصل الخلاف إلى المحكمة، نمثل موكلينا أمام المحاكم التجارية، ونبني الموقف على المستندات والتوقيت لا على العموميات.",
+      "en": "We examine a commercial relationship before it becomes a dispute: drafting contracts, setting guarantees and managing claims. When a disagreement reaches court, we represent clients before the commercial courts and build the case on documents and timing rather than generalities."
+    },
+    "scope": [
+      {
+        "ar": "صياغة ومراجعة العقود التجارية والاتفاقيات الإطارية.",
+        "en": "Drafting and reviewing commercial contracts and framework agreements."
+      },
+      {
+        "ar": "المطالبات المالية ومسارات التحصيل والإنذارات الرسمية.",
+        "en": "Financial claims, recovery routes and formal notices."
+      },
+      {
+        "ar": "المنازعات أمام المحاكم التجارية وطلبات التنفيذ.",
+        "en": "Commercial court disputes and enforcement applications."
+      },
+      {
+        "ar": "قضايا الإفلاس والتصفية وإعادة الهيكلة.",
+        "en": "Insolvency, liquidation and restructuring matters."
+      },
+      {
+        "ar": "استشارات يومية لإدارات المشتريات والمبيعات.",
+        "en": "Day-to-day advice for procurement and sales teams."
+      }
+    ],
+    "cases": [
+      {
+        "ar": "نزاع على دفعات متأخرة بين مورد ومقاول في مشروع تجاري.",
+        "en": "A dispute over delayed payments between a supplier and a contractor on a commercial project."
+      },
+      {
+        "ar": "مراجعة عقد توزيع حصري قبل التوقيع، وتعديل بند الإنهاء والمنافسة.",
+        "en": "Reviewing an exclusive distribution agreement before signature, with changes to termination and non-compete clauses."
+      },
+      {
+        "ar": "مطالبة تتعلق بشيك ضمان بعد تنفيذ الالتزام التعاقدي.",
+        "en": "A claim concerning a security cheque after the contractual obligation had been performed."
+      }
+    ],
+    "process": [
+      {
+        "title": {
+          "ar": "قراءة السجل",
+          "en": "Reading the record"
+        },
+        "body": {
+          "ar": "نجمع العقود والمراسلات وإشعارات التسليم، ونحدد الوقائع التي يمكن إثباتها.",
+          "en": "We gather contracts, correspondence and delivery notes, then establish which facts can be proved."
+        }
+      },
+      {
+        "title": {
+          "ar": "بناء الموقف",
+          "en": "Building the position"
+        },
+        "body": {
+          "ar": "نصوغ الطلب أو الدفاع، ونقدر كلفة النزاع وبدائل التسوية قبل أي خطوة.",
+          "en": "We frame the claim or defence and assess the cost of litigation against settlement options."
+        }
+      },
+      {
+        "title": {
+          "ar": "المرافعة أو التسوية",
+          "en": "Advocacy or settlement"
+        },
+        "body": {
+          "ar": "نمثل الموكل أمام المحكمة، أو نتفاوض على اتفاق مكتوب قابل للتنفيذ.",
+          "en": "We represent the client in court, or negotiate a written and enforceable settlement."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "ar": "هل يمكن رفع الدعوى في مدينة أخرى؟",
+          "en": "Can a claim be filed in another city?"
+        },
+        "a": {
+          "ar": "تحدد قواعد الاختصاص المكاني المحكمة المختصة، وقد يكون موطن المدعى عليه أو مكان تنفيذ العقد أو مكان وقوع النزاع هو المعيار. نراجع ذلك قبل إعداد الطلب.",
+          "en": "The rules of territorial jurisdiction determine the competent court. The defendant's seat, the place of performance or the place of the dispute may be relevant. We review this before filing."
+        }
+      },
+      {
+        "q": {
+          "ar": "ما المستندات التي يلزم تجهيزها؟",
+          "en": "Which documents should be prepared?"
+        },
+        "a": {
+          "ar": "العقد الأصلي وملاحقه، والفواتير، وإشعارات التسليم، والمراسلات، وأي إقرارات أو ضمانات. تكفي نسخة واضحة أولية لبدء التقييم.",
+          "en": "The original contract and annexes, invoices, delivery notes, correspondence and any acknowledgements or guarantees. A clear initial set is enough to begin the assessment."
+        }
+      },
+      {
+        "q": {
+          "ar": "هل التسوية ممكنة بعد قيد الدعوى؟",
+          "en": "Is settlement possible after filing?"
+        },
+        "a": {
+          "ar": "نعم، ويمكن أن تكون التسوية أسرع وأقل كلفة. نضع حدودًا واضحة لها، ونضمن أن يكون الاتفاق قابلًا للتنفيذ ويحفظ حقوق الموكل.",
+          "en": "Yes, and it can be faster and less costly. We set clear limits and make sure the agreement is enforceable and protects the client's rights."
+        }
+      }
+    ]
+  },
+  {
+    "id": "labour",
+    "number": "02",
+    "title": {
+      "ar": "قانون العمل والمنازعات العمالية",
+      "en": "Labour law and employment disputes"
+    },
+    "summary": {
+      "ar": "حقوق العامل وصاحب العمل، وإنهاء العلاقة التعاقدية، والتمثيل أمام المحاكم العمالية.",
+      "en": "Employer and employee rights, termination, and representation before the labour courts."
+    },
+    "kicker": {
+      "ar": "المجال الثاني · العمل",
+      "en": "Practice two · Employment"
+    },
+    "intro": {
+      "ar": "تتكرر منازعات العمل لأن السياسة المكتوبة لا تلاحق التطبيق اليومي. نعمل على الجانب الوقائي أولًا: العقود واللوائح وسلالم الجزاءات، ثم ندافع عن الموكل عند نشوء الخلاف، سواء كان عاملًا أو منشأة.",
+      "en": "Employment disputes often begin where written policy and daily practice diverge. We work preventively first — contracts, internal rules and disciplinary scales — then defend the client when a dispute arises, whether an employee or an organisation."
+    },
+    "scope": [
+      {
+        "ar": "إعداد عقود العمل ومراجعة بنودها ومكافآتها.",
+        "en": "Preparing employment contracts and reviewing their terms and benefits."
+      },
+      {
+        "ar": "مستحقات نهاية الخدمة والمكافآت والإجازات.",
+        "en": "End-of-service entitlements, bonuses and leave."
+      },
+      {
+        "ar": "التحقيق التأديبي والجزاءات والنقل.",
+        "en": "Disciplinary investigations, sanctions and transfers."
+      },
+      {
+        "ar": "المنازعات أمام المحاكم العمالية وطلبات التنفيذ.",
+        "en": "Labour court disputes and enforcement applications."
+      },
+      {
+        "ar": "مراجعة لوائح العمل والسياسات الداخلية للمنشآت.",
+        "en": "Reviewing workplace regulations and internal policies."
+      }
+    ],
+    "cases": [
+      {
+        "ar": "دفاع عن منشأة في دعوى فصل تعسفي مع توثيق سجل الإنذارات.",
+        "en": "Defending an organisation in an unfair dismissal claim with a documented record of warnings."
+      },
+      {
+        "ar": "مطالبة عامل بمكافأة نهاية الخدمة وبدل إجازات غير مستخدمة.",
+        "en": "An employee claim for end-of-service benefits and unpaid leave."
+      },
+      {
+        "ar": "مراجعة لائحة جزاءات داخلية قبل اعتمادها وتطبيقها.",
+        "en": "Reviewing an internal disciplinary code before adoption and application."
+      }
+    ],
+    "process": [
+      {
+        "title": {
+          "ar": "تحديد العلاقة",
+          "en": "Defining the relationship"
+        },
+        "body": {
+          "ar": "نراجع العقد والراتب والمسمى والمهام الفعلية، لأن التطبيق قد يختلف عن النص.",
+          "en": "We review the contract, salary, title and actual duties, because practice may differ from the text."
+        }
+      },
+      {
+        "title": {
+          "ar": "حساب المستحقات",
+          "en": "Calculating entitlements"
+        },
+        "body": {
+          "ar": "نضع حسابًا واضحًا للرواتب والإجازات والمكافآت، يدعمه كشف رسمي.",
+          "en": "We prepare a clear calculation of salary, leave and benefits, supported by an official statement."
+        }
+      },
+      {
+        "title": {
+          "ar": "المفاوضة أو الدعوى",
+          "en": "Negotiation or claim"
+        },
+        "body": {
+          "ar": "نبدأ بالتسوية عندما تكون ممكنة، ونتجه إلى المحكمة عندما تحمي الحقوق بشكل أفضل.",
+          "en": "We begin with settlement where possible, and go to court where that better protects the rights."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "ar": "هل يشترط وجود عقد مكتوب لرفع الدعوى؟",
+          "en": "Is a written contract required to bring a claim?"
+        },
+        "a": {
+          "ar": "لا، لكن العقد المكتوب يسهل إثبات الشروط. عند غيابه نعتمد على المراسلات وكشوف الرواتب وشهادات الشهود والمهام الفعلية.",
+          "en": "No, but a written contract makes the terms easier to prove. Without one we rely on correspondence, payroll records, witness statements and actual duties."
+        }
+      },
+      {
+        "q": {
+          "ar": "كم تستغرق المنازعة العمالية؟",
+          "en": "How long does an employment dispute take?"
+        },
+        "a": {
+          "ar": "تختلف المدة بحسب جودة المستندات ومسار التسوية. نعطي تقديرًا واقعيًا في الجلسة الأولى، ولا نعد بمدة لا نتحكم بها.",
+          "en": "It varies with the quality of documents and the settlement path. We give a realistic estimate at the first meeting and do not promise timelines outside our control."
+        }
+      },
+      {
+        "q": {
+          "ar": "هل يمكن تسوية النزاع دون محكمة؟",
+          "en": "Can a dispute be settled without court?"
+        },
+        "a": {
+          "ar": "نعم، ويشترط أن تكون التسوية مكتوبة وواضحة في مبالغها ومواعيدها. نراجع الصيغة قبل التوقيع لضمان قابليتها للتنفيذ.",
+          "en": "Yes, provided the settlement is written and clear on amounts and dates. We review the wording before signature to ensure it can be enforced."
+        }
+      }
+    ]
+  },
+  {
+    "id": "real-estate",
+    "number": "03",
+    "title": {
+      "ar": "العقارات والتطوير العقاري",
+      "en": "Real estate and property development"
+    },
+    "summary": {
+      "ar": "البيوع والإيجارات، ومراجعة مستندات التطوير، ومنازعات الملكية والمقاولين.",
+      "en": "Sales and leases, development documents, and ownership or contractor disputes."
+    },
+    "kicker": {
+      "ar": "المجال الثالث · العقار",
+      "en": "Practice three · Property"
+    },
+    "intro": {
+      "ar": "العقار قرار طويل الأثر، وأغلى أخطائه ما يظهر بعد التوقيع. نراجع الملكية والتراخيص والعقود قبل الالتزام، ونمثل الأطراف في منازعات الإيجار والتطوير والمقاولات عندما تتعثر العلاقة.",
+      "en": "Property is a long-term decision, and the costliest mistakes appear after signature. We review title, permits and contracts before commitment, and represent parties in lease, development and construction disputes when a relationship breaks down."
+    },
+    "scope": [
+      {
+        "ar": "عقود البيع والإيجار السكني والتجاري.",
+        "en": "Residential and commercial sale and lease contracts."
+      },
+      {
+        "ar": "مراجعة مستندات الملكية والتراخيص قبل الشراء.",
+        "en": "Reviewing title documents and permits before purchase."
+      },
+      {
+        "ar": "منازعات الملكية والحدود والحقوق الارتفاقية.",
+        "en": "Disputes over title, boundaries and easements."
+      },
+      {
+        "ar": "عقود المقاولات والمطالبات المتعلقة بالمشاريع.",
+        "en": "Construction contracts and project-related claims."
+      },
+      {
+        "ar": "الإفراغ والتسجيل والعقارات المشتركة.",
+        "en": "Transfer, registration and jointly owned property."
+      }
+    ],
+    "cases": [
+      {
+        "ar": "مراجعة ملكية أرض قبل الشراء، مع كشف قيد قديم لم يُرفع.",
+        "en": "A pre-purchase title review that revealed an old registration not yet cleared."
+      },
+      {
+        "ar": "نزاع إيجار تجاري حول حق التجديد وزيادة القيمة الإيجارية.",
+        "en": "A commercial lease dispute over renewal and rent review."
+      },
+      {
+        "ar": "مطالبة مقاول بمستحقات مرحلية محتجزة بسبب تأخر اعتماد الأعمال.",
+        "en": "A contractor claim for stage payments withheld pending approval of works."
+      }
+    ],
+    "process": [
+      {
+        "title": {
+          "ar": "الفحص قبل الالتزام",
+          "en": "Due diligence"
+        },
+        "body": {
+          "ar": "نراجع الصك والرخصة والمخطط والالتزامات المسجلة على العقار.",
+          "en": "We review the title deed, permit, plan and registered encumbrances."
+        }
+      },
+      {
+        "title": {
+          "ar": "صياغة العقد",
+          "en": "Contract drafting"
+        },
+        "body": {
+          "ar": "نضبط الثمن والدفعات والتسليم والضمانات وآلية حل الخلاف.",
+          "en": "We set the price, payments, delivery, guarantees and dispute mechanism."
+        }
+      },
+      {
+        "title": {
+          "ar": "الحماية بعد التوقيع",
+          "en": "Post-signature protection"
+        },
+        "body": {
+          "ar": "نتابع الإفراغ والالتزامات، ونتدخل مبكرًا عند أول إخلال.",
+          "en": "We follow transfer and obligations, and intervene early at the first breach."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "ar": "ما أهم ما يُفحص قبل شراء عقار؟",
+          "en": "What matters most before buying property?"
+        },
+        "a": {
+          "ar": "الملكية نفسها، وحدودها، والرهون أو القيود المسجلة، والرخصة، ومطابقة الواقع للمخطط. الفحص المبكر أرخص من معالجة نزاع لاحق.",
+          "en": "Title itself, boundaries, registered mortgages or restrictions, permits and whether the property matches the plan. Early review is cheaper than later litigation."
+        }
+      },
+      {
+        "q": {
+          "ar": "هل يكفي العقد العرفي في الإيجار؟",
+          "en": "Is an informal lease sufficient?"
+        },
+        "a": {
+          "ar": "قد ينشئ التزامًا بين الطرفين، لكنه يضعف عند الإثبات أو التسجيل. نوصي بعقد مكتوب واضح ومُوثق بحسب نوع العلاقة.",
+          "en": "It may create obligations between the parties, but it is weaker in proof or registration. We recommend a clear written contract, documented according to the relationship."
+        }
+      },
+      {
+        "q": {
+          "ar": "كيف نتعامل مع تأخر المقاول؟",
+          "en": "How should contractor delay be handled?"
+        },
+        "a": {
+          "ar": "نرجع إلى عقد المقاولة وجدول المراحل، ونوثق التأخير والإنذارات. غالبًا يمكن معالجة الأمر قبل الوصول إلى إنهاء العقد.",
+          "en": "We return to the construction contract and milestone schedule, documenting delay and notices. It can often be addressed before termination."
+        }
+      }
+    ]
+  },
+  {
+    "id": "family",
+    "number": "04",
+    "title": {
+      "ar": "الأحوال الشخصية",
+      "en": "Family law"
+    },
+    "summary": {
+      "ar": "قضايا الأسرة بالسرية والاحترام: الحضانة والنفقة والميراث والتسويات.",
+      "en": "Family matters handled with discretion: custody, maintenance, inheritance and settlements."
+    },
+    "kicker": {
+      "ar": "المجال الرابع · الأسرة",
+      "en": "Practice four · Family"
+    },
+    "intro": {
+      "ar": "قضايا الأسرة لا تُقاس بالكسب والخسارة وحدها. نستمع أولًا، ونوضح المسار والخيارات، ثم نعمل على اتفاق يحفظ استقرار الأطفال ويقلل أثر النزاع، مع الاستعداد للتمثيل القضائي عند الحاجة.",
+      "en": "Family matters are not measured by winning alone. We listen first, explain the process and options, then work toward an agreement that protects children's stability and reduces the impact of conflict, while remaining ready to litigate where needed."
+    },
+    "scope": [
+      {
+        "ar": "الطلاق والخلع والتطليق للضرر.",
+        "en": "Divorce, khul' and divorce for harm."
+      },
+      {
+        "ar": "الحضانة والزيارة وتنظيم رؤية الأطفال.",
+        "en": "Custody, visitation and arrangements for children."
+      },
+      {
+        "ar": "النفقة والأجور والمسكن.",
+        "en": "Maintenance, wages and housing."
+      },
+      {
+        "ar": "الميراث والوصايا وقسمة التركات.",
+        "en": "Inheritance, wills and estate division."
+      },
+      {
+        "ar": "التسويات الأسرية والاتفاقات المكتوبة.",
+        "en": "Family settlements and written agreements."
+      }
+    ],
+    "cases": [
+      {
+        "ar": "اتفاق حضانة وزيارة يحفظ انتظام الدراسة ويحدد مواعيد واضحة.",
+        "en": "A custody and visitation agreement that protects schooling and sets clear times."
+      },
+      {
+        "ar": "قسمة تركة بين ورثة مع توثيق الحصص والمستحقات.",
+        "en": "Division of an estate among heirs with documented shares and entitlements."
+      },
+      {
+        "ar": "مطالبة بنفقة بعد تغير الظروف المعيشية.",
+        "en": "A maintenance claim following a change in circumstances."
+      }
+    ],
+    "process": [
+      {
+        "title": {
+          "ar": "لقاء سري",
+          "en": "Confidential meeting"
+        },
+        "body": {
+          "ar": "نسمع الوقائع ونراجع المستندات، ونحدد ما يمكن الاتفاق عليه وما يحتاج إلى حكم.",
+          "en": "We hear the facts, review documents and define what can be agreed and what requires a ruling."
+        }
+      },
+      {
+        "title": {
+          "ar": "خيار التسوية",
+          "en": "Settlement option"
+        },
+        "body": {
+          "ar": "نضع صيغة عملية تحفظ حقوق الأطراف والأطفال، وتقلل الجلسات والمواجهة.",
+          "en": "We prepare a practical formula that protects the parties and children and reduces hearings and confrontation."
+        }
+      },
+      {
+        "title": {
+          "ar": "التمثيل أمام المحكمة",
+          "en": "Court representation"
+        },
+        "body": {
+          "ar": "عند الحاجة، نمثل الموكل ونقدم الأدلة والطلبات في المواعيد النظامية.",
+          "en": "Where needed, we represent the client and submit evidence and requests within the statutory deadlines."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "ar": "هل يمكن الحفاظ على خصوصية القضية؟",
+          "en": "Can the matter remain private?"
+        },
+        "a": {
+          "ar": "نلتزم بسرية معلومات الموكل، ونتعامل مع المستندات بحذر. بعض الجلسات قد تكون علنية بحكم النظام، ونوضح ذلك مسبقًا.",
+          "en": "We keep client information confidential and handle documents carefully. Some hearings may be public by law, and we explain this in advance."
+        }
+      },
+      {
+        "q": {
+          "ar": "ما الذي يحدد الحضانة؟",
+          "en": "What determines custody?"
+        },
+        "a": {
+          "ar": "مصلحة المحضون هي المعيار الأساسي، وتُوزن مع القدرة والاستقرار والبيئة المناسبة. الاتفاق الواضح يخفف كثيرًا من أثر النزاع.",
+          "en": "The child's best interests are the primary standard, weighed with capacity, stability and a suitable environment. A clear agreement greatly reduces the impact of conflict."
+        }
+      },
+      {
+        "q": {
+          "ar": "هل يمكن تعديل اتفاق سابق؟",
+          "en": "Can a previous agreement be modified?"
+        },
+        "a": {
+          "ar": "نعم عند تغير الظروف أو ظهور ما لم يكن في الحسبان. نراجع الاتفاق السابق والأدلة الجديدة قبل تقديم الطلب.",
+          "en": "Yes, where circumstances change or matters unforeseen arise. We review the previous agreement and new evidence before applying."
+        }
+      }
+    ]
+  },
+  {
+    "id": "criminal",
+    "number": "05",
+    "title": {
+      "ar": "الدفاع الجنائي",
+      "en": "Criminal defence"
+    },
+    "summary": {
+      "ar": "تمثيل المتهمين والمجني عليهم في مراحل التحقيق والمحاكمة.",
+      "en": "Representing defendants and complainants through investigation and trial."
+    },
+    "kicker": {
+      "ar": "المجال الخامس · الجزاء",
+      "en": "Practice five · Criminal"
+    },
+    "intro": {
+      "ar": "في الدفاع الجنائي، أول ساعة قد تغير مسار الملف. نتدخل مبكرًا لحماية ضمانات الموكل، ونراجع أوراق التحقيق بدقة، ونقدم الدفاع بلغة قانونية هادئة أمام الجهة المختصة.",
+      "en": "In criminal defence, the first hour can change the course of a file. We intervene early to protect the client's guarantees, review investigation papers carefully and present the defence in calm legal language before the competent authority."
+    },
+    "scope": [
+      {
+        "ar": "الدفاع في الجرائم المالية والتجارية.",
+        "en": "Defence in financial and commercial offences."
+      },
+      {
+        "ar": "جرائم المعلوماتية والتعدي الإلكتروني.",
+        "en": "Cybercrime and online offences."
+      },
+      {
+        "ar": "الجرائم الواقعة على النفس والمال.",
+        "en": "Offences against persons and property."
+      },
+      {
+        "ar": "مرافقة التحقيق وطلبات الإفراج.",
+        "en": "Attending investigations and bail applications."
+      },
+      {
+        "ar": "الادعاء بالحق المدني للمجني عليهم.",
+        "en": "Civil claims for complainants."
+      }
+    ],
+    "cases": [
+      {
+        "ar": "دفاع في قضية شيكات وتوثيق حسن النية في المعاملة الأصلية.",
+        "en": "Defence in a cheque case, documenting good faith in the underlying transaction."
+      },
+      {
+        "ar": "مرافقة موكل في التحقيق وتقديم مستندات تثبت صحة التعامل.",
+        "en": "Attending a client's investigation and submitting documents proving the transaction."
+      },
+      {
+        "ar": "طلب إفراج مع ضمانات بعد انتهاء سبب التوقيف.",
+        "en": "A bail application with guarantees after the grounds for detention ended."
+      }
+    ],
+    "process": [
+      {
+        "title": {
+          "ar": "الاتصال الفوري",
+          "en": "Immediate contact"
+        },
+        "body": {
+          "ar": "نحدد الجهة ومرحلة الملف، وننبه إلى ما يجب فعله وما يجب تجنبه.",
+          "en": "We identify the authority and stage of the file and advise what to do and what to avoid."
+        }
+      },
+      {
+        "title": {
+          "ar": "دراسة الأوراق",
+          "en": "Paper review"
+        },
+        "body": {
+          "ar": "نقرأ المحاضر والأدلة ونحدد الثغرات والوقائع التي تحتاج إثباتًا.",
+          "en": "We read the records and evidence, identifying gaps and facts that need proof."
+        }
+      },
+      {
+        "title": {
+          "ar": "الدفاع",
+          "en": "The defence"
+        },
+        "body": {
+          "ar": "نقدم المذكرات ونحضر الجلسات، ونواكب الموكل حتى صدور الحكم.",
+          "en": "We submit memoranda, attend hearings and support the client until judgment."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "ar": "هل يحق للموكل الصمت في التحقيق؟",
+          "en": "May a client remain silent during investigation?"
+        },
+        "a": {
+          "ar": "الضمانات النظامية تحمي حق الدفاع، ويجب أن يكون أي تصريح واعيًا ومسبوقًا بمشورة. ننصح بعدم الإدلاء بأقوال قبل مراجعة المحامي.",
+          "en": "Statutory guarantees protect the right of defence, and any statement should be informed and preceded by advice. We recommend not giving statements before speaking to counsel."
+        }
+      },
+      {
+        "q": {
+          "ar": "هل يمكن حضور المحامي مع الموكل؟",
+          "en": "Can counsel attend with the client?"
+        },
+        "a": {
+          "ar": "نعم في الحدود التي يسمح بها النظام والإجراء. نوضح للموكل ما يمكن وما لا يمكن قبل الموعد.",
+          "en": "Yes, within the limits permitted by law and procedure. We explain what is and is not possible before the appointment."
+        }
+      },
+      {
+        "q": {
+          "ar": "هل يمكن التسوية في القضايا الجنائية؟",
+          "en": "Can criminal cases be settled?"
+        },
+        "a": {
+          "ar": "بعض القضايا تقبل الصلح أو التنازل، وبعضها لا. نراجع طبيعة الاتهام وموقف المجني عليه قبل تقديم أي اقتراح.",
+          "en": "Some matters allow reconciliation or withdrawal, others do not. We review the nature of the charge and the complainant's position before proposing anything."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arbitration",
+    "number": "06",
+    "title": {
+      "ar": "التحكيم وفض المنازعات",
+      "en": "Arbitration and dispute resolution"
+    },
+    "summary": {
+      "ar": "اتفاقيات التحكيم، والتمثيل أمام هيئاته، والوساطة والتسويات التجارية.",
+      "en": "Arbitration agreements, representation before tribunals, mediation and commercial settlement."
+    },
+    "kicker": {
+      "ar": "المجال السادس · التحكيم",
+      "en": "Practice six · Arbitration"
+    },
+    "intro": {
+      "ar": "التحكيم أداة قوية عندما يُصاغ جيدًا. نراجع شرط التحكيم قبل التعاقد، ونمثل الأطراف أمام الهيئات المحلية والدولية، ونتابع تنفيذ الحكم. وعندما تكون الوساطة أنسب، نقترحها بوضوح.",
+      "en": "Arbitration is a powerful tool when well drafted. We review the arbitration clause before contracting, represent parties before domestic and international tribunals, and follow enforcement. Where mediation is more suitable, we say so plainly."
+    },
+    "scope": [
+      {
+        "ar": "صياغة اتفاقيات التحكيم ومراجعة شروطها.",
+        "en": "Drafting arbitration agreements and reviewing their terms."
+      },
+      {
+        "ar": "التمثيل في التحكيم المحلي والدولي.",
+        "en": "Representation in domestic and international arbitration."
+      },
+      {
+        "ar": "تنفيذ أحكام التحكيم والطعن فيها.",
+        "en": "Enforcement of awards and challenges to them."
+      },
+      {
+        "ar": "الوساطة والتسويات التجارية.",
+        "en": "Mediation and commercial settlements."
+      },
+      {
+        "ar": "الرأي القانوني قبل نشوء النزاع.",
+        "en": "Pre-dispute legal opinions."
+      }
+    ],
+    "cases": [
+      {
+        "ar": "تمثيل طرف في تحكيم تجاري حول تنفيذ عقد توريد دولي.",
+        "en": "Representing a party in a commercial arbitration over an international supply contract."
+      },
+      {
+        "ar": "مراجعة شرط تحكيم في عقد إنشاءات وتصحيح تعارض في القواعد.",
+        "en": "Reviewing an arbitration clause in a construction contract and correcting conflicting rules."
+      },
+      {
+        "ar": "تسوية نزاع بين شريكين قبل بدء إجراءات التحكيم.",
+        "en": "Settling a shareholder dispute before arbitration began."
+      }
+    ],
+    "process": [
+      {
+        "title": {
+          "ar": "فحص الشرط",
+          "en": "Clause review"
+        },
+        "body": {
+          "ar": "نتحقق من صحة الاتفاق ونطاقه ولغة التحكيم ومكانه والقواعد المطبقة.",
+          "en": "We check validity, scope, language, seat and applicable rules."
+        }
+      },
+      {
+        "title": {
+          "ar": "إدارة الملف",
+          "en": "Case management"
+        },
+        "body": {
+          "ar": "نعد الطلبات والأدلة وجدول الجلسات، وننسق مع الخبراء عند الحاجة.",
+          "en": "We prepare submissions, evidence and the hearing schedule, coordinating experts where needed."
+        }
+      },
+      {
+        "title": {
+          "ar": "الحكم والتنفيذ",
+          "en": "Award and enforcement"
+        },
+        "body": {
+          "ar": "نتابع صدور الحكم ونساعد في إجراءات التنفيذ أو الطعن.",
+          "en": "We follow the award and assist with enforcement or challenge proceedings."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "ar": "ما الفرق بين التحكيم والمحكمة؟",
+          "en": "How does arbitration differ from court?"
+        },
+        "a": {
+          "ar": "التحكيم يقوم على اتفاق الأطراف، ويوفر مرونة في الإجراءات والسرية والاختصاص الفني. لكنه قد يكون أعلى كلفة، ولا يصلح لكل نزاع.",
+          "en": "Arbitration rests on party agreement and offers procedural flexibility, privacy and technical expertise. It can be more costly and does not suit every dispute."
+        }
+      },
+      {
+        "q": {
+          "ar": "هل يمكن تنفيذ حكم التحكيم في المملكة؟",
+          "en": "Can an arbitral award be enforced in Saudi Arabia?"
+        },
+        "a": {
+          "ar": "نعم وفق نظام التحكيم وإجراءات التنفيذ، بعد التحقق من شروطه. نراجع الحكم والمستندات قبل تقديم الطلب.",
+          "en": "Yes, under the Arbitration Law and enforcement procedures, once the conditions are met. We review the award and documents before applying."
+        }
+      },
+      {
+        "q": {
+          "ar": "هل يمكن اللجوء إلى الوساطة أولًا؟",
+          "en": "Can mediation be tried first?"
+        },
+        "a": {
+          "ar": "قد تكون الوساطة أسرع وأقل كلفة، خصوصًا في العلاقات التجارية المستمرة. نحدد ما إذا كانت مناسبة قبل الدخول في التحكيم.",
+          "en": "Mediation can be faster and cheaper, especially in ongoing commercial relationships. We assess whether it is suitable before arbitration."
+        }
+      }
+    ]
+  },
+  {
+    "id": "companies",
+    "number": "07",
+    "title": {
+      "ar": "الشركات والعقود",
+      "en": "Companies and contracts"
+    },
+    "summary": {
+      "ar": "تأسيس الشركات، والحوكمة، واتفاقيات الشركاء، وعمليات الاستحواذ.",
+      "en": "Company formation, governance, shareholder agreements and acquisitions."
+    },
+    "kicker": {
+      "ar": "المجال السابع · الشركات",
+      "en": "Practice seven · Corporate"
+    },
+    "intro": {
+      "ar": "الشركة الناجحة تحتاج هيكلًا واضحًا لا يعتمد على حسن النوايا. نساعد المؤسسين على ترتيب الملكية والإدارة والخروج، ونراجع العقود التي تحدد العلاقة قبل أن تصبح محل خلاف.",
+      "en": "A successful company needs a clear structure that does not rely on goodwill. We help founders arrange ownership, governance and exit, and review the contracts that define relationships before they become disputes."
+    },
+    "scope": [
+      {
+        "ar": "تأسيس الشركات وهياكل الملكية.",
+        "en": "Company formation and ownership structures."
+      },
+      {
+        "ar": "اتفاقيات الشركاء والمساهمين.",
+        "en": "Partner and shareholder agreements."
+      },
+      {
+        "ar": "الحوكمة ولوائح الإدارة والاجتماعات.",
+        "en": "Governance, board rules and meetings."
+      },
+      {
+        "ar": "الاستحواذ والفحص النافي للجهالة.",
+        "en": "Acquisitions and legal due diligence."
+      },
+      {
+        "ar": "العقود التجارية طويلة الأجل.",
+        "en": "Long-term commercial contracts."
+      }
+    ],
+    "cases": [
+      {
+        "ar": "تأسيس شركة بين ثلاثة شركاء مع اتفاق خروج واضح.",
+        "en": "Founding a company among three partners with a clear exit agreement."
+      },
+      {
+        "ar": "فحص نافٍ للجهالة قبل استحواذ على منشأة خدمات.",
+        "en": "Legal due diligence before acquiring a services business."
+      },
+      {
+        "ar": "مراجعة عقد إدارة بين مالك المنشأة والمشغل.",
+        "en": "Reviewing a management agreement between an owner and an operator."
+      }
+    ],
+    "process": [
+      {
+        "title": {
+          "ar": "تصميم الهيكل",
+          "en": "Structure design"
+        },
+        "body": {
+          "ar": "نحدد الكيان المناسب والملكية والصلاحيات وآلية القرار.",
+          "en": "We define the appropriate entity, ownership, authority and decision-making."
+        }
+      },
+      {
+        "title": {
+          "ar": "صياغة الوثائق",
+          "en": "Documentation"
+        },
+        "body": {
+          "ar": "نعد العقد التأسيسي واتفاق الشركاء واللوائح بما يحمي التوازن بين الشركاء.",
+          "en": "We prepare the articles, shareholder agreement and policies to protect the balance between partners."
+        }
+      },
+      {
+        "title": {
+          "ar": "المراجعة الدورية",
+          "en": "Periodic review"
+        },
+        "body": {
+          "ar": "نراجع الوثائق عند دخول شريك أو تغير النشاط أو الاستحواذ.",
+          "en": "We review documents when a partner joins, activity changes or an acquisition occurs."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "ar": "هل نحتاج اتفاق شركاء مستقلًا عن العقد التأسيسي؟",
+          "en": "Do we need a shareholder agreement separate from the articles?"
+        },
+        "a": {
+          "ar": "غالبًا نعم، لأنه يعالج تفاصيل لا توجد في العقد التأسيسي مثل الخروج والأولوية في البيع وحل الجمود. يجب أن يتوافق الوثيقان.",
+          "en": "Usually yes, because it addresses matters not covered in the articles, such as exit, pre-emption and deadlock. The two documents should be consistent."
+        }
+      },
+      {
+        "q": {
+          "ar": "ما الذي يكشفه الفحص النافي للجهالة؟",
+          "en": "What does legal due diligence reveal?"
+        },
+        "a": {
+          "ar": "الملكية والالتزامات والنزاعات والعقود الحساسة والوضع النظامي. نقدم تقريرًا يحدد المخاطر وأثرها على صفقة الاستحواذ.",
+          "en": "Ownership, liabilities, disputes, key contracts and regulatory position. We deliver a report identifying risks and their effect on the transaction."
+        }
+      },
+      {
+        "q": {
+          "ar": "هل يمكن تعديل اتفاق الشركاء لاحقًا؟",
+          "en": "Can the shareholder agreement be amended later?"
+        },
+        "a": {
+          "ar": "نعم باتفاق مكتوب وفق آلية التعديل فيه. نراجع التعديل مع أي التزامات تجاه الغير أو عقود تمويل.",
+          "en": "Yes, by written agreement under its amendment mechanism. We review it against third-party obligations or financing contracts."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ip",
+    "number": "08",
+    "title": {
+      "ar": "الملكية الفكرية",
+      "en": "Intellectual property"
+    },
+    "summary": {
+      "ar": "العلامات التجارية، وحقوق المؤلف، والأسرار التجارية، وعقود الترخيص.",
+      "en": "Trademarks, copyright, trade secrets and licensing agreements."
+    },
+    "kicker": {
+      "ar": "المجال الثامن · الإبداع",
+      "en": "Practice eight · Creativity"
+    },
+    "intro": {
+      "ar": "قيمة العلامة لا تقاس بعدد التسجيلات بل بقوة الحق وقابلية حمايته. نساعد على بناء محفظة ملكية فكرية واضحة، ونراجع عقود الترخيص والامتياز، ونتعامل مع حالات التقليد والتعدي.",
+      "en": "A brand's value is not measured by the number of registrations but by the strength and enforceability of its rights. We help build a clear IP portfolio, review licensing and franchise agreements, and handle imitation and infringement."
+    },
+    "scope": [
+      {
+        "ar": "تسجيل العلامات التجارية والاعتراضات.",
+        "en": "Trademark registration and oppositions."
+      },
+      {
+        "ar": "عقود الترخيص والامتياز التجاري.",
+        "en": "Licensing and franchise agreements."
+      },
+      {
+        "ar": "حماية حقوق المؤلف والمحتوى الرقمي.",
+        "en": "Copyright protection and digital content."
+      },
+      {
+        "ar": "الأسرار التجارية واتفاقيات السرية.",
+        "en": "Trade secrets and confidentiality agreements."
+      },
+      {
+        "ar": "منازعات التقليد والتعدي والمطالبات.",
+        "en": "Imitation, infringement and enforcement claims."
+      }
+    ],
+    "cases": [
+      {
+        "ar": "تسجيل علامة تجارية في فئتين، مع اعتراض على علامة مشابهة.",
+        "en": "Registering a trademark in two classes, with an opposition against a similar mark."
+      },
+      {
+        "ar": "مراجعة عقد امتياز تجاري قبل التوسع في ثلاث مدن.",
+        "en": "Reviewing a franchise agreement before expansion into three cities."
+      },
+      {
+        "ar": "مطالبة بحقوق مؤلف على محتوى استُخدم دون ترخيص.",
+        "en": "A copyright claim over content used without a licence."
+      }
+    ],
+    "process": [
+      {
+        "title": {
+          "ar": "جرد الحقوق",
+          "en": "Rights audit"
+        },
+        "body": {
+          "ar": "نحدد ما تملكه المنشأة من علامات ومحتوى وأسرار، وما يحتاج إلى حماية.",
+          "en": "We identify the marks, content and secrets the business owns, and what needs protection."
+        }
+      },
+      {
+        "title": {
+          "ar": "التسجيل والتعاقد",
+          "en": "Registration and contracts"
+        },
+        "body": {
+          "ar": "نقدم الطلبات ونصوغ عقود الترخيص والسرية بما يناسب النشاط.",
+          "en": "We file applications and draft licensing and confidentiality contracts suited to the business."
+        }
+      },
+      {
+        "title": {
+          "ar": "الحماية",
+          "en": "Enforcement"
+        },
+        "body": {
+          "ar": "نراقب التعدي، ونرسل الإنذارات، ونتابع الدعاوى أو التسويات.",
+          "en": "We monitor infringement, send notices and pursue claims or settlements."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "ar": "متى نبدأ بتسجيل العلامة؟",
+          "en": "When should a mark be registered?"
+        },
+        "a": {
+          "ar": "قبل الإطلاق التجاري إن أمكن، لتفادي استخدام علامة مشابهة. نبدأ بفحص أولي ثم نقدم الطلب في الفئات المناسبة.",
+          "en": "Before commercial launch where possible, to avoid using a similar mark. We begin with a clearance search, then file in the relevant classes."
+        }
+      },
+      {
+        "q": {
+          "ar": "هل تحمي حقوق المؤلف الأفكار؟",
+          "en": "Does copyright protect ideas?"
+        },
+        "a": {
+          "ar": "حقوق المؤلف تحمي شكل التعبير لا الفكرة المجردة. لذلك يهم توثيق النص والتصميم والملفات وتاريخ النشر.",
+          "en": "Copyright protects the form of expression, not an abstract idea. It is therefore important to document the text, design, files and publication date."
+        }
+      },
+      {
+        "q": {
+          "ar": "ما أهمية اتفاقية السرية؟",
+          "en": "Why is a confidentiality agreement important?"
+        },
+        "a": {
+          "ar": "تحدد ما يُعد سرًا وكيف يُستخدم، وتوفر أساسًا للمطالبة عند التسريب. لكنها لا تعوض ضبط الوصول الداخلي.",
+          "en": "It defines what is confidential and how it may be used, providing a basis for a claim if leaked. It does not replace internal access controls."
+        }
+      }
+    ]
+  }
+]

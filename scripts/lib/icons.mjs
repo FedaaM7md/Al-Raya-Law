@@ -8,6 +8,7 @@ export const socialIcons = {
   whatsapp: `<svg ${shared}><path d="M20 11.6a8 8 0 0 1-11.8 7L4 20l1.4-4.1A8 8 0 1 1 20 11.6Z"/><path d="M9 8.7c.2-.5.5-.6.8-.6h.5c.2 0 .4 0 .6.5l.7 1.7c.1.2 0 .5-.1.7l-.5.6c-.1.2-.3.3-.1.6.4.7 1.3 1.6 2.1 2 .3.1.4 0 .6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.3.1.2.1 1-.3 1.5-.4.5-1 1-1.8 1-.9 0-2.6-.5-4.2-2s-2.1-3.1-2.1-4c0-.8.4-1.6.9-2Z" fill="currentColor" stroke="none"/></svg>`,
   youtube: `<svg ${shared}><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9 5 3-5 3V9Z" fill="currentColor" stroke="none"/></svg>`,
   facebook: `<svg ${shared}><path d="M14.5 21v-7h2.4l.4-3h-2.8V9.2c0-.9.3-1.5 1.6-1.5H17V5.1c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1V11H8.2v3h2.4v7"/></svg>`,
+  x: `<svg ${shared}><path d="M4 4.5h3.4l5 6.6 5.6-6.6H20l-6.9 8 7.4 9.5h-3.4l-5.2-6.9-5.9 6.9H4l7.2-8.4L4 4.5Z"/></svg>`,
   tiktok: `<svg ${shared}><path d="M14 4v9.5a4 4 0 1 1-3.5-4"/><path d="M14 4c.4 2.3 1.9 3.8 4.2 4.1"/></svg>`
 };
 

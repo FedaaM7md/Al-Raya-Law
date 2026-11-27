@@ -1,15 +1,15 @@
 <footer class="site-footer">
   <div class="container">
+    <div class="footer-lead">
+      <span class="footer-emblem">{{{site.brand.logoMark}}}</span>
+      <p class="footer-legal-name">{{site.brand.legalName}}</p>
+      <p class="footer-blurb">{{site.footer.blurb}}</p>
+    </div>
+
     <div class="footer-top">
       <div class="footer-brand">
-        <span class="brand">
-          <span class="brand-mark">{{{site.brand.logoMark}}}</span>
-          <span class="brand-copy">
-            <span class="brand-name">{{site.brand.name}}</span>
-            <span class="brand-tagline">{{site.brand.tagline}}</span>
-          </span>
-        </span>
-        <p class="footer-blurb">{{site.footer.blurb}}</p>
+        <h2 class="footer-title">{{site.footer.aboutTitle}}</h2>
+        <p class="footer-note">{{site.footer.note}}</p>
         <ul class="social-list" aria-label="{{site.brand.name}}">
           {{#each site.social}}
           <li>
@@ -33,11 +33,15 @@
       <div class="footer-col">
         <h2 class="footer-title">{{site.a11y.footerContact}}</h2>
         <ul class="footer-contact">
-          <li><a href="{{site.contacts.phoneUrl}}">{{site.contacts.phoneDisplay}}</a></li>
+          <li><a href="{{site.contacts.phoneUrl}}" dir="ltr">{{site.contacts.phoneDisplay}}</a></li>
           <li><a href="{{site.contacts.emailUrl}}">{{site.contacts.email}}</a></li>
           <li>{{site.contacts.address}}</li>
-          <li>{{site.contacts.hours}}</li>
+          <li class="footer-hours">{{site.contacts.hours}}</li>
         </ul>
+        <a class="footer-map-link" href="{{site.contacts.mapsUrl}}" target="_blank" rel="noopener">
+          {{site.footer.mapLabel}}
+          <svg class="icon chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"/></svg>
+        </a>
       </div>
     </div>
 

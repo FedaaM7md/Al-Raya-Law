@@ -11,13 +11,15 @@
   <meta name="theme-color" content="{{themeColor}}">
   <link rel="icon" href="{{favicon}}" type="image/svg+xml">
   <link rel="preload" href="{{fontPreload}}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{displayPreload}}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/src/styles/main.css">
 </head>
 <body class="redirect-page">
   <main class="redirect-card">
     <span class="redirect-mark">{{{site.brand.logoMark}}}</span>
     <p class="redirect-name">{{site.brand.name}}</p>
-    <a class="btn btn-primary" href="{{target}}">{{site.brand.name}}</a>
+    <p class="redirect-link">{{site.brand.tagline}}</p>
+    <a class="btn btn-solid" href="{{target}}">{{site.brand.name}}</a>
   </main>
 </body>
 </html>

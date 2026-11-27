@@ -1,0 +1,350 @@
+{
+  "key": "profile",
+  "path": "/profile/",
+  "template": "profile",
+  "order": 3,
+  "ar": {
+    "title": "الملف التعريفي والشريك المؤسس | مكتب الراية",
+    "description": "الملف التعريفي لمكتب الراية للمحاماة: نبذة المكتب، والسيرة المهنية للشريك المؤسس خالد بن عبدالله الراشد، وفريق المحامين.",
+    "ogType": "profile",
+    "bodyClass": "page-profile",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "name": "الملف التعريفي لمكتب الراية",
+      "description": "نبذة عن المكتب والسيرة المهنية للشريك المؤسس وفريق المحامين.",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "خالد بن عبدالله الراشد",
+        "jobTitle": "الشريك المؤسس",
+        "worksFor": {
+          "@type": "LegalService",
+          "name": "مكتب الراية للمحاماة والاستشارات القانونية"
+        },
+        "alumniOf": ["جامعة الملك سعود", "جامعة لندن"],
+        "knowsLanguage": ["ar", "en"]
+      }
+    },
+    "toolbar": {
+      "eyebrow": "الملف التعريفي",
+      "title": "صفحة واحدة تُقرأ قبل الاجتماع.",
+      "lead": "نسخة معدّة للطباعة على ورق A4، تجمع نبذة المكتب والسيرة المهنية للشريك المؤسس وفريق العمل. استخدم زر الطباعة لحفظها بصيغة PDF.",
+      "printLabel": "طباعة / حفظ PDF",
+      "contactLabel": "تواصل مع المكتب"
+    },
+    "doc": {
+      "refLabel": "الملف التعريفي",
+      "refYear": "2026",
+      "title": "الملف التعريفي للمكتب والشريك المؤسس",
+      "subtitle": "نسخة معدّة لتقديم العروض والترشيحات · الرياض · 2026",
+      "aboutHeading": "أولًا · عن المكتب",
+      "about": [
+        "مكتب الراية مكتب محاماة واستشارات قانونية مقره الرياض، تأسس عام 1998. يعمل مع الأفراد والشركات في القضايا التي تحتاج درسًا طويلًا وموقفًا مكتوبًا، لا رأيًا سريعًا.",
+        "يتكوّن الفريق من خمسة محامين ومستشارين، يجمعون بين الممارسة القضائية والعمل الاستشاري. يتركز العمل في المنازعات التجارية والعمالية والعقارية، والتحكيم، وصياغة العقود، مع ممارسة مستقلة في الأحوال الشخصية والدفاع الجنائي والملكية الفكرية.",
+        "يعتمد المكتب نظام ملف واحد: شريك مسؤول، ومحامٍ منفذ، ومراجعة مستقلة قبل التسليم. تُحفظ المستندات إلكترونيًا، وتُحدّث حالة الملف أسبوعيًا لصاحب العلاقة."
+      ],
+      "factsHeading": "بطاقة المكتب",
+      "facts": [
+        {
+          "label": "التأسيس",
+          "value": "1998"
+        },
+        {
+          "label": "المقر",
+          "value": "حي العليا، الرياض"
+        },
+        {
+          "label": "الفريق",
+          "value": "5 محامين ومستشارين"
+        },
+        {
+          "label": "اللغات",
+          "value": "العربية والإنجليزية"
+        },
+        {
+          "label": "مجالات الممارسة",
+          "value": "8 مجالات"
+        },
+        {
+          "label": "الترخيص",
+          "value": "مرخص لدى وزارة العدل"
+        }
+      ],
+      "partnerHeading": "ثانيًا · الشريك المؤسس",
+      "partnerName": "خالد بن عبدالله الراشد",
+      "partnerRole": "شريك مؤسس · محامٍ ومحكم",
+      "partnerImage": {
+        "src": "/visuals/portrait-partner.svg",
+        "alt": "رسم جانبي للمحامي خالد بن عبدالله الراشد بالزي السعودي داخل إطار ذهبي",
+        "width": 800,
+        "height": 1000
+      },
+      "partnerBio": [
+        "محامٍ سعودي بدأ ممارسته عام 1998 بعد تخرجه في كلية الأنظمة بجامعة الملك سعود، ثم أكمل دراساته العليا في القانون التجاري بجامعة لندن. عمل في المنازعات التجارية والتحكيم، وأدار ملفات لشركات مقاولات وتجزئة وخدمات.",
+        "يؤمن بأن الرأي القانوني الجيد يبدأ من قراءة المستند لا من حفظ السوابق. يشرف على جودة المذكرات والمراجعة النهائية، ويقود ملفات التحكيم والمنازعات متعددة الأطراف."
+      ],
+      "cv": {
+        "educationTitle": "التعليم",
+        "education": [
+          "بكالوريوس الأنظمة — جامعة الملك سعود، الرياض، 1996.",
+          "ماجستير القانون التجاري — جامعة لندن، 2000.",
+          "دبلوم التحكيم التجاري — معهد التحكيم، 2006."
+        ],
+        "admissionsTitle": "التراخيص والعضوية",
+        "admissions": [
+          "ترخيص المرافعة أمام المحاكم، 2001.",
+          "التسجيل في قائمة المحامين أمام المحاكم التجارية، 2004.",
+          "محكم معتمد في منازعات العقود التجارية، 2010."
+        ],
+        "experienceTitle": "الخبرة العملية",
+        "experience": [
+          {
+            "period": "1998 – 2003",
+            "role": "محامٍ متدرب ثم محامٍ",
+            "place": "مكتب قانوني في الرياض",
+            "note": "عمل على المذكرات والمرافعات في القضايا التجارية والعمالية."
+          },
+          {
+            "period": "2003 – 2009",
+            "role": "شريك في قسم المنازعات",
+            "place": "مكتب محاماة ريادي",
+            "note": "قاد فرقًا في نزاعات المقاولات والعقود التجارية."
+          },
+          {
+            "period": "2009 – 2017",
+            "role": "مستشار قانوني",
+            "place": "مجموعة شركات خدمات وتجزئة",
+            "note": "أشرف على العقود والسياسات والنزاعات التشغيلية."
+          },
+          {
+            "period": "2017 – الآن",
+            "role": "شريك مؤسس",
+            "place": "مكتب الراية",
+            "note": "يشرف على جودة العمل وملفات التحكيم والمنازعات الكبرى."
+          }
+        ],
+        "notableTitle": "أعمال بارزة",
+        "notable": [
+          "قاد دفاع منشأة في نزاع تجاري متعدد الأطراف انتهى بتسوية موثقة.",
+          "راجع اتفاقية شراكة لمجموعة خدمات قبل دخول مستثمر جديد.",
+          "مثّل موردًا في تحكيم تجاري حول تنفيذ عقد توريد دولي.",
+          "صاغ محفظة عقود إيجار تجاري لمجموعة تجزئة في ثلاث مدن."
+        ],
+        "membershipsTitle": "المسؤوليات المهنية",
+        "memberships": [
+          "عضو هيئة المحامين السعوديين.",
+          "عضو جمعية التحكيم التجاري.",
+          "مستشار متعاون في برامج تدريب العقود التجارية."
+        ],
+        "languagesTitle": "اللغات",
+        "languages": [
+          "العربية — لغة أم.",
+          "الإنجليزية — إجادة مهنية."
+        ]
+      },
+      "teamHeading": "ثالثًا · فريق المكتب",
+      "teamLead": "خمسة محامين ومستشارين، لكل ملف شريك مسؤول ومحامٍ منفذ.",
+      "team": [
+        {
+          "initials": "ن",
+          "name": "نورة بنت سعد السبيعي",
+          "role": "شريكة · الشركات والعقود",
+          "focus": "تأسيس الشركات، اتفاقيات الشركاء، الاستحواذ."
+        },
+        {
+          "initials": "ف",
+          "name": "فهد بن ماجد المطيري",
+          "role": "شريك · المنازعات والتحكيم",
+          "focus": "المحاكم التجارية، التحكيم، تنفيذ الأحكام."
+        },
+        {
+          "initials": "ل",
+          "name": "ليان بنت حسين الحربي",
+          "role": "محامية أولى · الأحوال الشخصية",
+          "focus": "الحضانة، النفقة، التركات والتسويات."
+        },
+        {
+          "initials": "ع",
+          "name": "عبدالرحمن بن سليمان الزهراني",
+          "role": "محامٍ أول · العقارات والمقاولات",
+          "focus": "البيوع والإيجارات، عقود المقاولات، الملكية."
+        }
+      ],
+      "footerNote": "هذه النسخة للتعريف بالمكتب، ولا تُعد عرضًا ملزمًا أو استشارة قانونية.",
+      "footerLine": "مكتب الراية للمحاماة والاستشارات القانونية · حي العليا، الرياض · +966 50 000 0000 · info@example.com"
+    },
+    "printNote": "عند الطباعة، تُخفى عناصر الموقع ويُطبع الملف وحده على A4. اختر «حفظ بصيغة PDF» من نافذة الطباعة."
+  },
+  "en": {
+    "title": "Firm profile and founding partner | Al-Raya",
+    "description": "The Al-Raya firm profile: an introduction to the practice, the professional CV of founding partner Khalid A. Al-Rashed, and the legal team.",
+    "ogType": "profile",
+    "bodyClass": "page-profile",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "name": "Al-Raya firm profile",
+      "description": "An introduction to the firm, the founding partner's professional CV and the legal team.",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Khalid A. Al-Rashed",
+        "jobTitle": "Founding Partner",
+        "worksFor": {
+          "@type": "LegalService",
+          "name": "Al-Raya Law Firm & Legal Consultancy"
+        },
+        "alumniOf": ["King Saud University", "University of London"],
+        "knowsLanguage": ["ar", "en"]
+      }
+    },
+    "toolbar": {
+      "eyebrow": "Firm profile",
+      "title": "One page to read before the meeting.",
+      "lead": "An A4 print-ready profile bringing together the firm, the founding partner's CV and the team. Use the print button to save it as a PDF.",
+      "printLabel": "Print / save PDF",
+      "contactLabel": "Contact the office"
+    },
+    "doc": {
+      "refLabel": "Firm profile",
+      "refYear": "2026",
+      "title": "Firm profile and founding partner",
+      "subtitle": "Prepared for proposals and nominations · Riyadh · 2026",
+      "aboutHeading": "One · About the firm",
+      "about": [
+        "Al-Raya is a law firm and legal consultancy based in Riyadh, established in 1998. We work with individuals and companies on matters that need long study and a written position, not a quick opinion.",
+        "The team comprises five lawyers and consultants combining court practice with advisory work. The core of the practice is commercial, employment and property disputes, arbitration and contract drafting, with independent work in family law, criminal defence and intellectual property.",
+        "The firm runs a one-file system: a responsible partner, a handling lawyer and an independent review before delivery. Documents are stored electronically and the file status is updated weekly for the client."
+      ],
+      "factsHeading": "Firm at a glance",
+      "facts": [
+        {
+          "label": "Established",
+          "value": "1998"
+        },
+        {
+          "label": "Office",
+          "value": "Al Olaya, Riyadh"
+        },
+        {
+          "label": "Team",
+          "value": "5 lawyers and consultants"
+        },
+        {
+          "label": "Languages",
+          "value": "Arabic and English"
+        },
+        {
+          "label": "Practice areas",
+          "value": "8 areas"
+        },
+        {
+          "label": "Licence",
+          "value": "Licensed by the Ministry of Justice"
+        }
+      ],
+      "partnerHeading": "Two · The founding partner",
+      "partnerName": "Khalid A. Al-Rashed",
+      "partnerRole": "Founding Partner · Lawyer and arbitrator",
+      "partnerImage": {
+        "src": "/visuals/portrait-partner.svg",
+        "alt": "A profile illustration of Khalid A. Al-Rashed in Saudi formal dress within a gold frame",
+        "width": 800,
+        "height": 1000
+      },
+      "partnerBio": [
+        "A Saudi lawyer who began practice in 1998 after graduating from the College of Law at King Saud University, then completed postgraduate study in commercial law at the University of London. He has worked in commercial disputes and arbitration, handling files for construction, retail and services companies.",
+        "He believes good legal advice begins with reading the document, not memorising precedents. He oversees the quality of submissions and final review, and leads arbitration and multi-party disputes."
+      ],
+      "cv": {
+        "educationTitle": "Education",
+        "education": [
+          "LL.B — King Saud University, Riyadh, 1996.",
+          "LL.M in Commercial Law — University of London, 2000.",
+          "Diploma in Commercial Arbitration — Arbitration Institute, 2006."
+        ],
+        "admissionsTitle": "Admissions and memberships",
+        "admissions": [
+          "Licensed to plead before the courts, 2001.",
+          "Registered before the commercial courts, 2004.",
+          "Approved arbitrator in commercial contract disputes, 2010."
+        ],
+        "experienceTitle": "Professional experience",
+        "experience": [
+          {
+            "period": "1998 – 2003",
+            "role": "Trainee, then lawyer",
+            "place": "A Riyadh law office",
+            "note": "Worked on submissions and pleadings in commercial and employment cases."
+          },
+          {
+            "period": "2003 – 2009",
+            "role": "Partner, disputes group",
+            "place": "A leading Saudi law firm",
+            "note": "Led teams in construction and commercial contract disputes."
+          },
+          {
+            "period": "2009 – 2017",
+            "role": "Legal counsel",
+            "place": "Services and retail group",
+            "note": "Oversaw contracts, policies and operational disputes."
+          },
+          {
+            "period": "2017 – present",
+            "role": "Founding partner",
+            "place": "Al-Raya",
+            "note": "Oversees quality, arbitration and major disputes."
+          }
+        ],
+        "notableTitle": "Selected work",
+        "notable": [
+          "Led the defence of a company in a multi-party commercial dispute concluded by a documented settlement.",
+          "Reviewed a services group's partnership agreement before a new investor joined.",
+          "Represented a supplier in a commercial arbitration over an international supply contract.",
+          "Drafted a commercial lease portfolio for a retail group across three cities."
+        ],
+        "membershipsTitle": "Professional responsibilities",
+        "memberships": [
+          "Member of the Saudi Bar Association.",
+          "Member of the Commercial Arbitration Association.",
+          "Contributing adviser to commercial contract training programmes."
+        ],
+        "languagesTitle": "Languages",
+        "languages": [
+          "Arabic — native.",
+          "English — professional fluency."
+        ]
+      },
+      "teamHeading": "Three · The team",
+      "teamLead": "Five lawyers and consultants; every file has a responsible partner and a handling lawyer.",
+      "team": [
+        {
+          "initials": "N",
+          "name": "Noura S. Al-Subaie",
+          "role": "Partner · Companies and contracts",
+          "focus": "Company formation, shareholder agreements, acquisitions."
+        },
+        {
+          "initials": "F",
+          "name": "Fahad M. Al-Mutairi",
+          "role": "Partner · Disputes and arbitration",
+          "focus": "Commercial courts, arbitration, enforcement."
+        },
+        {
+          "initials": "L",
+          "name": "Layan H. Al-Harbi",
+          "role": "Senior associate · Family law",
+          "focus": "Custody, maintenance, estates and settlements."
+        },
+        {
+          "initials": "A",
+          "name": "Abdulrahman S. Al-Zahrani",
+          "role": "Senior associate · Property and construction",
+          "focus": "Sales and leases, construction contracts, title."
+        }
+      ],
+      "footerNote": "This profile introduces the firm; it is not a binding offer or legal advice.",
+      "footerLine": "Al-Raya Law Firm & Legal Consultancy · Al Olaya, Riyadh · +966 50 000 0000 · info@example.com"
+    },
+    "printNote": "When printing, the site chrome is hidden and the profile is printed on A4. Choose “Save as PDF” in the print dialog."
+  }
+}
