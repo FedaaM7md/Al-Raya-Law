@@ -90,6 +90,8 @@ function main() {
   const locales = site.locales.map((entry) => entry.code);
   const defaultLocale = site.defaultLocale;
 
+  check(pages.length === 4, `LITE scope requires four page pairs, found ${pages.length}`);
+
   const pageUrls = new Map();
   for (const page of pages) {
     for (const locale of locales) pageUrls.set(localeUrl(locale, page.path), page);
@@ -185,6 +187,28 @@ function main() {
 
       const headings = html.match(/<h1\b/gi) || [];
       check(headings.length === 1, `${output}: expected exactly one <h1>, found ${headings.length}`);
+      check(!/<style\b/i.test(html), `${output}: inline <style> found (CSP forbids it)`);
+      check(html.includes('class="skip-link"'), `${output}: skip link is missing`);
+      check(html.includes('wa-float'), `${output}: sticky WhatsApp link is missing`);
+      check(html.includes('fedaamohamed.com'), `${output}: credit link is missing`);
+
+      if (page.key === 'home') {
+        const layers = (html.match(/data-emblem-layer/g) || []).length;
+        check(layers === 4, `${output}: the emblem needs four stroke layers, found ${layers}`);
+        check(html.includes('data-emblem-replay'), `${output}: emblem replay control is missing`);
+      }
+      if (page.key === 'practice') {
+        const anchors = (html.match(/data-area-block/g) || []).length;
+        check(anchors === 8, `${output}: expected eight practice areas, found ${anchors}`);
+      }
+      if (page.key === 'profile') {
+        check(html.includes('data-print'), `${output}: print button is missing`);
+        check(html.includes('a4-sheet'), `${output}: A4 document sheet is missing`);
+      }
+      if (page.key === 'contact') {
+        check(html.includes('data-validate'), `${output}: consultation form is missing`);
+        check(html.includes('data-area-select'), `${output}: area-of-law selector is missing`);
+      }
       const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((match) => match[1]);
       const duplicateIds = ids.filter((id, index) => ids.indexOf(id) !== index);
       check(duplicateIds.length === 0, `${output}: duplicate id(s): ${[...new Set(duplicateIds)].join(', ')}`);
@@ -273,6 +297,25 @@ function main() {
     }
   } else {
     errors.push('src/styles/main.css is missing');
+  }
+
+  const cssFileForFeatures = path.join(root, 'src', 'styles', 'main.css');
+  if (fs.existsSync(cssFileForFeatures)) {
+    const css = fs.readFileSync(cssFileForFeatures, 'utf8');
+    check(css.includes('@media print'), 'main.css: print stylesheet is missing');
+    check(css.includes('prefers-reduced-motion'), 'main.css: reduced-motion styles are missing');
+  }
+  for (const font of [
+    'amiri-arabic-400.woff2',
+    'amiri-arabic-700.woff2',
+    'amiri-latin-400.woff2',
+    'amiri-latin-700.woff2',
+    'plex-arabic-400.woff2',
+    'plex-arabic-600.woff2',
+    'plex-latin-400.woff2',
+    'plex-latin-600.woff2'
+  ]) {
+    check(fs.existsSync(path.join(root, 'public', 'fonts', font)), `Missing self-hosted font: ${font}`);
   }
 
   const redirectFile = path.join(root, 'index.html');

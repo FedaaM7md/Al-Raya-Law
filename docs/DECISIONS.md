@@ -1,63 +1,60 @@
 # Decisions
 
-This file records the choices that shape the starter and the reasoning behind them. It is intentionally short.
+This file records the choices behind the Al-Raya build. It is intentionally short and specific to this project.
 
-## Static, not Laravel
+## LITE scope, static delivery
 
-The LITE scope is a finished multi-page static site. There is no PHP, database, admin panel or server-side session. Content lives in JSON, the build writes real HTML files, and the only runtime code is a small module bundle. This keeps hosting simple and the public page fast.
+The approved scope is a polished static site: four page pairs, no PHP, database, admin panel or login. Content lives in JSON, the build writes real HTML files under `/ar/` and `/en/`, and the runtime is a small original JavaScript bundle. This keeps the demo fast, portable and easy to hand over.
 
-## Build-time pages, not a client router
+## Four pages, one continuous voice
 
-Each page is a real HTML file at `/ar/<path>/index.html` and `/en/<path>/index.html`. There is no client-side router and no JavaScript requirement for navigation. The root `index.html` redirects to the default language with a meta refresh, followed by a normal link.
+The public brief lists more sections than the LITE scope allows. The four agreed pages absorb the important material:
 
-The pages are written to the project root during the build step rather than kept as source files, because Vite chooses the output directory from the HTML file's location. Keeping the source in `src/templates` and `content` avoids two copies of every page and makes clean URLs line up with the final folder structure. The written folders are ignored by Git.
+- the home page carries positioning, the practice-area index, the partner message, the “شعارنا” story, the principles, legal notes and the consultation CTA;
+- the practice-areas page combines all eight areas with anchors, so the firm still presents the full service list;
+- the profile page carries the firm profile, the founding partner's CV and the five-person team;
+- the contact page carries the consultation form, channels and map card.
 
-## A small in-house template engine
+There are no dead links to pages that do not exist.
 
-A dependency-free engine keeps the starter to three packages and makes the syntax easy to read in plain HTML. It escapes by default, supports the three blocks needed by the demo, and allows compile-time partial includes. Triple braces are reserved for trusted SVG logo markup.
+## “Quiet authority” as a visual system
 
-JSON rather than Markdown or a CMS was chosen because every string needs two languages and many strings belong to structured groups (items, filters, tabs, stats). Editors can change a price or a sentence without touching markup.
+The firm is represented by ivory paper, deep green-black ink, muted gold hairlines and generous margins. Amiri is used for display text in both languages, IBM Plex Sans Arabic for body text. English receives modest tracking where it helps small labels; Arabic never receives tracking, uppercase treatment or a monospace face.
 
-## Bilingual by construction
+The header is a piece of letterhead: a thin location/issue strip, a centred wordmark with the banner emblem, a gold rule and rectangular controls. Buttons and cards are square, not pill-shaped, to keep the tone formal.
 
-Every content object is `{ ar, en }`. The build collapses it for the active language, so a template never has to branch on language. Navigation, contacts, forms, image alt text and footer credit all follow the same rule. The language switch keeps the reader on the same logical page.
+## The emblem is the signature section
 
-Arabic uses the same font family as Latin (Readex Pro supports both). Arabic never receives letter-spacing or uppercase styling; those refinements are scoped to `html[lang="en"]`.
+The mark is original and built from four strokes: a pointed arch (the frame that holds trust), a banner (the name and direction), a scale (facts weighed before opinion) and a foundation (text and rule). The SVG is inline and each layer is a real path with `pathLength="1"`. When the section enters the viewport, JavaScript adds one layer class at a time and marks the corresponding explanation. The full mark is visible without JavaScript and immediately under reduced motion. A replay button restarts the sequence.
 
-## Logical CSS
+The logo and favicon reuse the same construction at small sizes, so the identity is consistent from the 2.45rem header mark to the large section drawing.
 
-Spacing, insets, borders and transforms use logical properties. The drawer starts at the inline start and its slide direction flips with `dir="rtl"`. Chevrons are mirrored for RTL. There is one stylesheet, not two.
+## A4 profile, real print styles
 
-## Typography and assets
-
-Readex Pro is self-hosted in two OFL subsets, Arabic and Latin, with `font-display: swap` and a preload for the active language. No external font or script request is made at runtime.
-
-There are no stock photographs. The demo art is original SVG, built from the brand tokens and designed to look intentional at card and hero sizes. Every slot is content-driven, so a real photograph can replace an SVG by changing one JSON object.
-
-The social card is written by a small in-house PNG writer from the theme colours; the favicon is written from the brand glyph. Sites that want a bespoke card can set `assets.ogImage` to their own file.
+The firm profile is not a styled web page pretending to be a document. It is an A4 sheet at 210 × 297 mm with a letterhead, sections, a CV and a team list. A visible print button calls `window.print()`. The print stylesheet hides the header, footer, floating WhatsApp, toolbar and footnote, removes the paper texture and shadow, sets white paper and A4 margins, and keeps facts, timeline rows and team rows from breaking mid-item. The tested output is two A4 pages.
 
 ## Forms without a backend
 
-The default form opens WhatsApp because the demo must submit somewhere real without a server. The message is assembled from labelled fields and the number in `site.contacts`. If `site.form.endpoint` is later filled in, the same form posts `FormData` there and the build adds the endpoint origin to `connect-src`.
+The consultation form validates in the browser, uses a honeypot and a minimum-time trap, and opens WhatsApp with a formatted message. `site.form.endpoint` is empty by default; if a form service is connected later, the same form posts `FormData` there and the build adds that origin to `connect-src`. No email is sent by the demo.
 
-A honeypot and a minimum-time trap reduce low-effort spam. They accept silently rather than explaining the trap.
+The practice-area CTA appends `?area=<id>`; a small module preselects the matching option. The form remains usable without that query string.
 
-## Cart and storage
+## Content model
 
-The cart module wraps every `localStorage` call in `try/catch`, validates parsed items and falls back to memory. It dispatches a `cart:change` event and exposes the active cart on `window.SiteCarts` so a site-specific cart page can render without another dependency.
+`content/site.json` holds brand, contacts, navigation, footer and form settings. `content/practice-areas.json` is shared by the home index and the practice-areas page, so the eight areas cannot drift apart. `content/pages/*.json` holds the page-specific copy. Every translatable string is an `{ ar, en }` object, and image slots are content-driven so real photographs can replace the SVG art without template changes.
 
-## Security
+## SEO and security
 
-The CSP is delivered in a meta tag because a static starter cannot assume a particular server. It forbids inline scripts, inline styles and `eval`. The JSON-LD block is inert data; it is the one permitted inline `script` element and is explicitly allowed by the check. The `_headers` file supplies the usual security headers for hosts that support it, and the README shows the equivalent server rule for clean URLs.
+Canonical, hreflang and Open Graph use `site.baseUrl`; the demo uses a reserved example domain. Each page supplies a fitting JSON-LD type: `LegalService`, `CollectionPage`, `ProfilePage` and `ContactPage`. The sitemap, robots file and favicon are written or checked by the build.
 
-No analytics is included. A client request to add one is a deliberate change, not a default.
+CSP is a meta tag with `script-src 'self'`, `style-src 'self'`, no `unsafe-inline` and no `unsafe-eval`. The only inline script is inert JSON-LD. `public/_headers` supplies the usual security headers for static hosts that read it. External links use `rel="noopener"`.
 
-## Demo brand
+## Performance
 
-Nawa is a neutral placeholder with a complete visual system so the starter looks finished, not like a grey wireframe. It is not a client identity. Copy, contacts, art and tokens are all meant to be replaced before a site is shown.
+There are no runtime fonts, scripts or images from a CDN. Fonts are self-hosted WOFF2 subsets; the body and display fonts for the active language are preloaded. The final build is one CSS file and one JS file (about 68 KB combined before compression at the time of writing). Reveal and emblem motion are progressive enhancements, and reduced motion removes both.
 
 ## Verification
 
-`npm run check` is deliberately opinionated: it checks page pairs, titles, descriptions, canonical and hreflang links, all internal links, all local assets, the strict CSP, inline styles, image alt text, the footer credit, sitemap, robots and the root redirect. It fails the build rather than warning, so a content edit cannot quietly leave a dead link behind.
+`npm run check` verifies the four page pairs, titles, descriptions, canonical, hreflang, JSON-LD, internal links and anchors, local assets, strict CSP, absence of inline styles or executable inline scripts, image alt text, the footer copyright and credit, the sitemap, robots, fonts and the signature/profile/contact features. It fails the build instead of silently warning.
 
-Visual and interaction reviews were done in a real Chromium build at 375 and 1366 pixels, including the drawer, sheet, tabs, filters, slider, lightbox, form validation, WhatsApp success state, cart storage and both languages. The four required widths (375, 768, 1024, 1366) report no horizontal overflow.
+The visual review used a real Chromium build at 375, 768, 1024 and 1366 px. All 32 page/width combinations reported no horizontal overflow; all fonts loaded; no image was broken. Print media was reviewed at A4 width, and `--print-to-pdf` produced two pages with no site chrome.
